@@ -1,0 +1,1078 @@
+{
+  "posts_ingested_at": "2026-12-07T09:44:55Z",
+  "months": [
+    {
+      "month": "2025-01",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-02",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-03",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-04",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-05",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-06",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-07",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-08",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-09",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-10",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-11",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2025-12",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-01",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-02",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-03",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-04",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-05",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-06",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-07",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-08",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-09",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-10",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-11",
+      "complete": true,
+      "hours_open": 336
+    },
+    {
+      "month": "2026-12",
+      "complete": false,
+      "hours_open": 138
+    }
+  ],
+  "periods": [
+    {
+      "period": "2025",
+      "first_month": "2025-01",
+      "last_month": "2025-12"
+    },
+    {
+      "period": "all",
+      "first_month": "2025-01",
+      "last_month": "2026-12"
+    },
+    {
+      "period": "2026",
+      "first_month": "2026-01",
+      "last_month": "2026-12"
+    },
+    {
+      "period": "last_12",
+      "first_month": "2026-01",
+      "last_month": "2026-12"
+    },
+    {
+      "period": "last_6",
+      "first_month": "2026-07",
+      "last_month": "2026-12"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "ai-building-blocks",
+      "title": "AI building blocks and libraries named in job posts",
+      "section": "AI",
+      "about": "Job posts that name each AI building block (AI agents, evals, RAG, MCP), LLMs in general, or a well-known AI library or provider, out of all job posts in the group. A technology counts for a post when one of its roles lists it or the post gives it as the company's stack.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "technology",
+        "job_posts",
+        "of_job_posts"
+      ],
+      "rows": 1491
+    },
+    {
+      "id": "ai-signal-profile",
+      "title": "Pay and remote work by kind of AI role",
+      "section": "AI",
+      "about": "For applied AI roles, core ML roles, AI-product-only roles and roles with no AI signal: how many offer remote work, how many name a salary, and the median pay in US dollars a year at the middle of the stated range. A median is given when the group has at least 5 salaries.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "ai_signal",
+        "roles",
+        "remote_roles",
+        "roles_with_pay",
+        "median_usd"
+      ],
+      "rows": 272
+    },
+    {
+      "id": "ai-signal-technologies",
+      "title": "Technologies that go with each AI signal",
+      "section": "AI",
+      "about": "The 20 technologies named most in job posts with applied AI roles, core ML roles, AI-product-only roles and roles with no AI signal.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "ai_signal",
+        "rank",
+        "technology",
+        "job_posts",
+        "of_job_posts"
+      ],
+      "rows": 400
+    },
+    {
+      "id": "ai-signal",
+      "title": "AI work in roles, per month",
+      "section": "AI",
+      "about": "Each role is one of four: applied AI (builds with LLMs, agents or AI APIs), core ML (trains models or builds ML infrastructure), AI product only (the company sells AI but this role is not AI work), or none. Use the role family filter to see which kinds of role carry each signal.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "roles",
+        "applied_ai",
+        "core_ml",
+        "ai_product_only",
+        "no_ai"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "ai-tool-use",
+      "title": "Job posts that talk about using AI tools at work",
+      "section": "AI",
+      "about": "Job posts that ask the candidate to work with AI tools such as coding assistants (required), or say the team uses or welcomes them (mentioned). A company that sells an AI product does not count by that alone.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "job_posts",
+        "required",
+        "mentioned"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "companies-back-after-a-year",
+      "title": "Who is back a year later",
+      "section": "Year over year",
+      "about": "Of the companies that posted in a month, how many posted again in the same month a year later, and how many at any time in the 12 months after. The same for roles: a role is \"still listed\" when the same company lists the same title in the same month a year later. Titles are compared as written, so this is a lower limit. complete is false while the newer thread is still open.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "year_before",
+        "complete",
+        "companies_year_before",
+        "back_same_month",
+        "back_same_month_pct",
+        "back_within_12_months",
+        "back_within_12_months_pct",
+        "roles_year_before",
+        "roles_still_listed",
+        "roles_still_listed_pct"
+      ],
+      "rows": 12
+    },
+    {
+      "id": "companies-new-and-returning",
+      "title": "New and returning companies per month",
+      "section": "Market overview",
+      "about": "Of the companies posting in a month, how many appear in the data for the first time and how many posted in an earlier month. The data starts in January 2025, so the first months count almost every company as new; read this chart from 2026 on.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "companies",
+        "new_companies",
+        "returning_companies",
+        "also_posted_the_month_before"
+      ],
+      "rows": 24
+    },
+    {
+      "id": "company-repeat-posts",
+      "title": "Companies that post again and again",
+      "section": "Company behaviour",
+      "about": "For every company that posted in at least 2 months: the months it was active, its job posts and roles, how many roles state pay, how many of its posts repeat an earlier post of its own word for word, and the title it listed in the most months. These are facts about the posts, not a judgement of the company.",
+      "filters": [],
+      "time": "none",
+      "columns": [
+        "company_key",
+        "company_name",
+        "months_active",
+        "of_months",
+        "first_month",
+        "last_month",
+        "job_posts",
+        "roles",
+        "roles_with_pay",
+        "identical_reposts",
+        "longest_listed_title",
+        "longest_listed_months"
+      ],
+      "rows": 1160
+    },
+    {
+      "id": "company-timeline",
+      "title": "Company hiring timeline",
+      "section": "Company behaviour",
+      "about": "One row per company and month it posted in, for companies active in at least 3 months: job posts, roles, how the roles can be worked, how many state pay, and the technologies named that month (up to 20, in alphabetical order). A month with no row is a month the company did not post. Company names are in \"Companies that post again and again\".",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "company_key",
+        "month",
+        "job_posts",
+        "roles",
+        "remote_roles",
+        "hybrid_roles",
+        "onsite_roles",
+        "roles_with_pay",
+        "technologies"
+      ],
+      "rows": 4137
+    },
+    {
+      "id": "experience-asked",
+      "title": "Years of experience a role asks for",
+      "section": "Fun facts",
+      "about": "Roles by the least number of years of experience their post asks for. \"5+ years\" and \"at least 5 years\" both count as 5, and ten or more are one group. Most roles name no number: they are the row where `years` is empty.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "years",
+        "roles"
+      ],
+      "rows": 58
+    },
+    {
+      "id": "funding-stage",
+      "title": "Hiring, pay and remote work by company stage",
+      "section": "Seniority and stage",
+      "about": "Job posts, roles and companies for each funding stage the posts state, with the number of remote roles and the median pay (US dollars a year, shown when at least 5 roles give a salary). Most posts state no stage.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "funding_stage",
+        "job_posts",
+        "roles",
+        "companies",
+        "remote_roles",
+        "roles_with_pay",
+        "median_usd"
+      ],
+      "rows": 2205
+    },
+    {
+      "id": "how-to-apply",
+      "title": "How a job post asks you to apply",
+      "section": "Fun facts",
+      "about": "Job posts by the way to apply they give: an email address (direct_email), a link to a form or a careers page (application_link), both, or neither (not_stated). The model reads this from each post.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "contact_type",
+        "job_posts"
+      ],
+      "rows": 20
+    },
+    {
+      "id": "industry",
+      "title": "Hiring by industry",
+      "section": "Seniority and stage",
+      "about": "Job posts, roles and companies by what the company does, as the post describes it. Every job post has exactly one industry.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "industry",
+        "job_posts",
+        "roles",
+        "companies"
+      ],
+      "rows": 5518
+    },
+    {
+      "id": "month-over-month-companies",
+      "title": "Companies that appeared and dropped, month over month",
+      "section": "Month over month",
+      "about": "Against the month before: companies that posted this month and not last month (appeared), last month and not this month (dropped), and in both (stayed). The examples are the up to 10 companies of each group with the most active months. A month whose thread is still open has too many \"dropped\" companies: some have not posted yet.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "change",
+        "companies",
+        "examples"
+      ],
+      "rows": 69
+    },
+    {
+      "id": "month-over-month-technologies",
+      "title": "Technologies that moved most, month over month",
+      "section": "Month over month",
+      "about": "Against the month before: the 8 technologies whose share of job posts rose most and the 8 whose share fell most, in percentage points. A technology needs 15 job posts in one of the two months.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "direction",
+        "rank",
+        "technology",
+        "job_posts",
+        "job_posts_before",
+        "share_pct",
+        "share_before_pct",
+        "change_points"
+      ],
+      "rows": 302
+    },
+    {
+      "id": "monthly-volume",
+      "title": "Job posts, roles and companies per month",
+      "section": "Market overview",
+      "about": "The size of each monthly thread: job posts, the roles they list, and the different companies that posted. The newest month keeps growing until its thread is 14 days old.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "job_posts",
+        "roles",
+        "companies"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "pay-range-tops",
+      "title": "The highest pay figure of a role, in bands",
+      "section": "Fun facts",
+      "about": "Roles whose pay can be compared in US dollars a year, by the highest figure the post gives for the role: the top of a range, or the one figure when there is no range. Each band is named by where it starts (0 is under $100K, 300000 is $300K or more), with the highest figure found in it. A role that is listed again in a later month counts once in a period (same company, same title, same figure), so a company that repeats one well-paid role every month does not fill the top band alone. The pay page counts every listing.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "from_usd",
+        "roles",
+        "highest_usd"
+      ],
+      "rows": 30
+    },
+    {
+      "id": "post-length",
+      "title": "Length of a job post, with the pay and without",
+      "section": "Fun facts",
+      "about": "The length of a job post in words: the median, the shortest and the longest. The posts that state the pay of at least one role are counted apart from the posts that state none. A word is anything between two spaces, so a link counts as one word; HTML tags are not counted.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "shows_pay",
+        "job_posts",
+        "median_words",
+        "shortest_words",
+        "longest_words"
+      ],
+      "rows": 10
+    },
+    {
+      "id": "post-words",
+      "title": "Words in the job posts",
+      "section": "Fun facts",
+      "about": "Job posts whose text contains each word or phrase, out of all job posts of the period. This is a plain search of the post as it was written, not the model's reading of it: a post counts once however often it says the word, and a word with two meanings counts for both. Capital and small letters are the same, except for MCP and RAG, which count only in capitals. The list of words is fixed here in the query.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "word",
+        "job_posts",
+        "of_job_posts"
+      ],
+      "rows": 295
+    },
+    {
+      "id": "remote-regions",
+      "title": "Regions that restricted remote roles are open to",
+      "section": "Work mode and geography",
+      "about": "For remote roles limited to a country or region, the places they name. A role open to two regions counts in both. Regions are country codes or names such as EUROPE and LATAM.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "rank",
+        "region",
+        "roles",
+        "of_roles"
+      ],
+      "rows": 1088
+    },
+    {
+      "id": "remote-scope",
+      "title": "Where remote roles can be done from",
+      "section": "Work mode and geography",
+      "about": "Of the roles that offer remote work: open worldwide, limited to a country or region, or with no region named in the post.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "remote_roles",
+        "worldwide",
+        "restricted",
+        "region_not_stated"
+      ],
+      "rows": 360
+    },
+    {
+      "id": "roles-back-after-a-year",
+      "title": "Roles listed again a year later",
+      "section": "Year over year",
+      "about": "The roles themselves: the same company listing the same title in the same month one year apart, with the HN comment of each year so both posts can be opened. A role that never closed, or one that opens every year.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "year_before",
+        "company_name",
+        "title",
+        "post_year_before",
+        "post"
+      ],
+      "rows": 271
+    },
+    {
+      "id": "roles-new-and-carried-over",
+      "title": "New and carried-over roles per month",
+      "section": "Market overview",
+      "about": "A role is carried over when the same company listed the same title in the month before. Titles are compared as written, so a reworded title counts as new. January 2025 has no month before it, so all its roles count as new.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "roles",
+        "carried_over",
+        "new_roles"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "salary-by-country",
+      "title": "Pay by country",
+      "section": "Compensation",
+      "about": "US dollars a year at the middle of the stated range, for roles tied to a place in each country. A role with offices in two countries counts in both. Roles with no place named (most fully remote roles) are left out. Groups with fewer than 5 salaries are left out.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "country",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 199
+    },
+    {
+      "id": "salary-by-role-family",
+      "title": "Pay by role family",
+      "section": "Compensation",
+      "about": "US dollars a year, taken at the middle of each role's stated range. The median is the middle role; a quarter of roles pay less than p25 and a quarter pay more than p75. Groups with fewer than 5 salaries are left out. The role_family \"all\" row is every role together.",
+      "filters": [
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "scope",
+        "role_family",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 314
+    },
+    {
+      "id": "salary-by-scope",
+      "title": "Pay by remote scope",
+      "section": "Compensation",
+      "about": "US dollars a year at the middle of the stated range, for remote roles open worldwide, remote roles limited to a region, and onsite or hybrid roles. Groups with fewer than 5 salaries are left out.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "work_scope",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 239
+    },
+    {
+      "id": "salary-by-seniority",
+      "title": "Pay by seniority",
+      "section": "Compensation",
+      "about": "US dollars a year at the middle of the stated range. A role open to two levels (senior or staff) counts in both. \"not_stated\" is a role whose post names no level. Groups with fewer than 5 salaries are left out.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "seniority",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 844
+    },
+    {
+      "id": "salary-by-technology",
+      "title": "Pay by technology",
+      "section": "Compensation",
+      "about": "US dollars a year at the middle of the stated range, for roles that name each technology. The 25 technologies with the most salaries are kept in each group, and a technology needs at least 10 salaries. Pay follows the role and the company more than one technology, so read this as \"roles that use X\", not \"what X pays\".",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "rank",
+        "technology",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 1542
+    },
+    {
+      "id": "salary-over-time",
+      "title": "Pay per quarter",
+      "section": "Compensation",
+      "about": "US dollars a year at the middle of the stated range, by the quarter the role was posted in. Quarters are used because one month has too few salaries. Groups with fewer than 5 salaries are left out.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "quarter",
+      "columns": [
+        "quarter",
+        "role_family",
+        "scope",
+        "roles_with_pay",
+        "p25_usd",
+        "median_usd",
+        "p75_usd"
+      ],
+      "rows": 352
+    },
+    {
+      "id": "salary-transparency",
+      "title": "Roles that state their pay, per month",
+      "section": "Compensation",
+      "about": "How many roles give a salary figure, and how many of those can be compared in US dollars a year (hourly and daily rates cannot). Equity is counted when the post mentions it for the role.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "roles",
+        "with_pay",
+        "with_yearly_usd",
+        "mention_equity"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "seasonality",
+      "title": "Slow and busy months of the year",
+      "section": "Year over year",
+      "about": "For each calendar month, how its thread compares with the average month of its own year, averaged over every full year since 2012 (thread sizes, no model). -10 means the month is usually 10% smaller than the average month of its year. years_below counts the years in which it was below its year's average: a month that is below in nearly every year is a real seasonal dip.",
+      "filters": [],
+      "time": "none",
+      "columns": [
+        "month_of_year",
+        "month_name",
+        "against_average_month_pct",
+        "lowest_year_pct",
+        "highest_year_pct",
+        "years_below",
+        "years"
+      ],
+      "rows": 12
+    },
+    {
+      "id": "seniority",
+      "title": "Seniority of roles, per month",
+      "section": "Seniority and stage",
+      "about": "Roles by the level words in the post. A role open to two levels counts in both. About half of all roles name no level and are in not_stated.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "roles",
+        "intern",
+        "junior",
+        "mid",
+        "senior",
+        "staff_plus",
+        "lead_manager",
+        "not_stated"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "skill-roles",
+      "title": "Roles and the technologies they name",
+      "section": "Skill gap",
+      "about": "One row for each role of the two newest years that names a technology: its year, kind of role, work mode, pay, technologies and company. The skill gap page checks a stack against these rows in the browser, so no visitor causes a query. A technology counts for a role when the role lists it (required or nice to have) or the post gives it as the company's stack. Pay is in US dollars a year, the middle of the range, and empty when the role states none. The company is a number that only tells one company from another (the page counts companies, it does not name them); it is empty when the post names no company.",
+      "filters": [],
+      "time": "none",
+      "columns": [
+        "year",
+        "role_family",
+        "scope",
+        "salary_usd",
+        "technologies",
+        "company"
+      ],
+      "rows": 8033
+    },
+    {
+      "id": "technology-breadth",
+      "title": "How many technologies a job post names",
+      "section": "Technology",
+      "about": "For each group of job posts: how many name at least one technology, how many technology names they give in all (each name once per post), and how many different technologies appear.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "job_posts",
+        "posts_naming_any",
+        "names_given",
+        "technologies"
+      ],
+      "rows": 445
+    },
+    {
+      "id": "technology-momentum",
+      "title": "Technology momentum",
+      "section": "Technology",
+      "about": "For each technology over the newest 12 months: its share of job posts in the newest 6 months against the 6 months before (growth), how many of its roles are remote, and the median pay of its roles. Momentum is growth times median pay in units of $100,000, so a technology that grows and pays well ranks first. A technology needs 30 job posts in the 12 months, because growth worked out from fewer posts is mostly chance. The same rows feed the side-by-side comparison of two technologies.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "none",
+      "columns": [
+        "role_family",
+        "scope",
+        "technology",
+        "job_posts",
+        "recent_share_pct",
+        "earlier_share_pct",
+        "growth_pct",
+        "remote_roles_pct",
+        "worldwide_remote_roles_pct",
+        "roles_with_pay",
+        "median_usd",
+        "momentum"
+      ],
+      "rows": 312
+    },
+    {
+      "id": "technology-pairs-by-stage",
+      "title": "Technologies requested together, by company stage",
+      "section": "Technology",
+      "about": "The 15 most common technology pairs for each funding stage, over all months. Most job posts state no stage, so the groups are small.",
+      "filters": [],
+      "time": "none",
+      "columns": [
+        "funding_stage",
+        "rank",
+        "technology",
+        "with_technology",
+        "job_posts",
+        "of_job_posts"
+      ],
+      "rows": 120
+    },
+    {
+      "id": "technology-pairs",
+      "title": "Technologies requested together",
+      "section": "Technology",
+      "about": "Pairs of technologies named for the same role, counted in job posts. The 25 most common pairs are kept in each group.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "rank",
+        "technology",
+        "with_technology",
+        "job_posts"
+      ],
+      "rows": 9859
+    },
+    {
+      "id": "technology-partners",
+      "title": "What goes with each technology",
+      "section": "Technology",
+      "about": "For each of the 100 most requested technologies, the 12 technologies most often named for the same role. together_pct is the share of the first technology's job posts that also name the second. Pick a technology to see what is asked for with it.",
+      "filters": [],
+      "time": "period",
+      "columns": [
+        "period",
+        "technology_rank",
+        "technology",
+        "technology_job_posts",
+        "rank",
+        "with_technology",
+        "together_job_posts",
+        "together_pct"
+      ],
+      "rows": 2400
+    },
+    {
+      "id": "technology-trend",
+      "title": "Technologies month by month",
+      "section": "Technology",
+      "about": "Job posts naming each of the 40 most requested technologies, per month, out of all job posts in the group. A month with no post for a technology has no row: read a missing row as zero.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "technology",
+        "job_posts",
+        "of_job_posts"
+      ],
+      "rows": 22308
+    },
+    {
+      "id": "thread-fill",
+      "title": "How fast a thread fills",
+      "section": "Year over year",
+      "about": "The share of a thread's job posts that have arrived by the end of each day, averaged over the finished threads, with the slowest and the fastest thread. Use it to judge a thread that is still open: if 80% of posts usually arrive by day 4, a 4-day-old thread is likely to end about a quarter larger.",
+      "filters": [],
+      "time": "none",
+      "columns": [
+        "day",
+        "arrived_pct",
+        "slowest_thread_pct",
+        "fastest_thread_pct",
+        "threads"
+      ],
+      "rows": 14
+    },
+    {
+      "id": "thread-sizes",
+      "title": "Thread size since 2011",
+      "section": "Year over year",
+      "about": "The number of top-level comments in every \"Who is hiring?\" thread since 2011, as HN reports it. No model is involved. It includes deleted comments and the few that are not job posts, so it runs a little above the job-post counts of 2025 and 2026. complete is false while the thread is still open.",
+      "filters": [],
+      "time": "month",
+      "columns": [
+        "month",
+        "top_level_comments",
+        "complete"
+      ],
+      "rows": 186
+    },
+    {
+      "id": "top-cities",
+      "title": "Cities with the most roles",
+      "section": "Work mode and geography",
+      "about": "Roles tied to each city, as the posts name it. Nearby cities are not grouped: Palo Alto and San Francisco are separate, and \"Bay Area\" is its own entry when a post writes it that way.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "rank",
+        "city",
+        "country",
+        "roles",
+        "of_roles"
+      ],
+      "rows": 5777
+    },
+    {
+      "id": "top-countries",
+      "title": "Countries with the most roles",
+      "section": "Work mode and geography",
+      "about": "Roles tied to a place in each country. A role with offices in two countries counts in both. Roles with no place named (most fully remote roles) are in of_roles only.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "rank",
+        "country",
+        "roles",
+        "of_roles"
+      ],
+      "rows": 3910
+    },
+    {
+      "id": "top-technologies",
+      "title": "Most requested technologies",
+      "section": "Technology",
+      "about": "Job posts that name each technology, out of all job posts in the group. A technology counts for a role when the role lists it (required or nice to have) or the post gives it as the company's stack. The top 30 are kept in each group.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "period",
+      "columns": [
+        "period",
+        "role_family",
+        "scope",
+        "rank",
+        "technology",
+        "job_posts",
+        "of_job_posts",
+        "roles",
+        "of_roles"
+      ],
+      "rows": 10669
+    },
+    {
+      "id": "visa-sponsorship",
+      "title": "Visa sponsorship per month",
+      "section": "Work mode and geography",
+      "about": "Roles whose post says visa sponsorship is offered, says it is not, or says nothing. Most posts say nothing.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "scope",
+        "roles",
+        "sponsors",
+        "does_not_sponsor",
+        "not_stated"
+      ],
+      "rows": 1871
+    },
+    {
+      "id": "work-mode",
+      "title": "Remote, hybrid and onsite roles per month",
+      "section": "Work mode and geography",
+      "about": "How many roles offer each way of working. A role that offers two (remote or onsite) counts in both, so the three can add up to more than the number of roles.",
+      "filters": [
+        "role_family"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "role_family",
+        "roles",
+        "remote",
+        "hybrid",
+        "onsite",
+        "not_stated"
+      ],
+      "rows": 360
+    },
+    {
+      "id": "year-over-year",
+      "title": "This month against the same month last year",
+      "section": "Year over year",
+      "about": "Each month beside the same month a year earlier, so the season is the same on both sides. A thread takes posts for about 14 days. When the newer thread is younger than that (complete is false), both sides count only the posts of their first hours_compared hours, so a young thread is not compared with a finished one. For a finished thread hours_compared is empty and every post counts.",
+      "filters": [
+        "role_family",
+        "scope"
+      ],
+      "time": "month",
+      "columns": [
+        "month",
+        "year_before",
+        "role_family",
+        "scope",
+        "hours_compared",
+        "complete",
+        "job_posts",
+        "job_posts_year_before",
+        "roles",
+        "roles_year_before",
+        "companies",
+        "companies_year_before"
+      ],
+      "rows": 1006
+    }
+  ]
+}

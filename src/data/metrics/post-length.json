@@ -1,0 +1,29 @@
+{
+  "id": "post-length",
+  "title": "Length of a job post, with the pay and without",
+  "section": "Fun facts",
+  "about": "The length of a job post in words: the median, the shortest and the longest. The posts that state the pay of at least one role are counted apart from the posts that state none. A word is anything between two spaces, so a link counts as one word; HTML tags are not counted.",
+  "filters": [],
+  "time": "period",
+  "columns": [
+    "period",
+    "shows_pay",
+    "job_posts",
+    "median_words",
+    "shortest_words",
+    "longest_words"
+  ],
+  "rows": [
+    ["2025",false,2970,137,7,718],
+    ["2025",true,987,152,15,432],
+    ["2026",false,2176,142,7,759],
+    ["2026",true,1014,170,13,613],
+    ["all",false,5146,139,7,759],
+    ["all",true,2001,161,13,613],
+    ["last_12",false,2176,142,7,759],
+    ["last_12",true,1014,170,13,613],
+    ["last_6",false,837,147,8,759],
+    ["last_6",true,489,170,39,613]
+  ],
+  "sql": "with lengths as (\n  -- The text of the post without its HTML tags (the same rule as in post-words.sql).\n  select p.thread_month as month,\n         exists (select 1 from roles r where r.hn_comment_id = p.hn_comment_id and r.salary_disclosed) as shows_pay,\n         array_length(regexp_split_to_array(trim(regexp_replace(w.text_html, '<[^>]+>', ' ', 'g')), '\\s+'), 1) as words\n  from posts p\n  join raw_posts w on w.hn_comment_id = p.hn_comment_id\n  where p.is_job_post\n)\nselect t.period,\n       l.shows_pay,\n       count(*)                                                        as job_posts,\n       round(percentile_cont(0.5) within group (order by l.words))::int as median_words,\n       min(l.words)                                                    as shortest_words,\n       max(l.words)                                                    as longest_words\nfrom metric_periods t\njoin lengths l on l.month between t.first_month and t.last_month\ngroup by t.period, l.shows_pay\norder by 1, 2;"
+}

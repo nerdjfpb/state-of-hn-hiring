@@ -1,0 +1,32 @@
+{
+  "id": "seasonality",
+  "title": "Slow and busy months of the year",
+  "section": "Year over year",
+  "about": "For each calendar month, how its thread compares with the average month of its own year, averaged over every full year since 2012 (thread sizes, no model). -10 means the month is usually 10% smaller than the average month of its year. years_below counts the years in which it was below its year's average: a month that is below in nearly every year is a real seasonal dip.",
+  "filters": [],
+  "time": "none",
+  "columns": [
+    "month_of_year",
+    "month_name",
+    "against_average_month_pct",
+    "lowest_year_pct",
+    "highest_year_pct",
+    "years_below",
+    "years"
+  ],
+  "rows": [
+    [1,"Jan",-17.5,-44.7,8.6,10,13],
+    [2,"Feb",3.2,-25.8,26.8,7,13],
+    [3,"Mar",4.5,-9.1,27.2,5,13],
+    [4,"Apr",-2.7,-23.2,16,8,13],
+    [5,"May",7.6,-16.2,20.4,4,13],
+    [6,"Jun",0,-14.6,14.9,7,13],
+    [7,"Jul",-1,-16.3,17.9,6,13],
+    [8,"Aug",4.1,-12.6,36.2,6,13],
+    [9,"Sep",-9.6,-24.6,6,11,13],
+    [10,"Oct",6.5,-27.3,50.1,4,13],
+    [11,"Nov",5.8,-17.8,25.7,4,13],
+    [12,"Dec",-1,-24.2,27.7,9,13]
+  ],
+  "sql": "with full_years as (\n  select extract(year from thread_month)::int as year, avg(top_level_comments) as average_month\n  from threads\n  group by 1\n  having count(*) = 12 and bool_and(fetched_at - opened_at >= interval '14 days')\n)\nselect extract(month from t.thread_month)::int                                     as month_of_year,\n       to_char(t.thread_month, 'Mon')                                              as month_name,\n       round(100 * avg(t.top_level_comments / y.average_month) - 100, 1)           as against_average_month_pct,\n       round(100 * min(t.top_level_comments / y.average_month) - 100, 1)           as lowest_year_pct,\n       round(100 * max(t.top_level_comments / y.average_month) - 100, 1)           as highest_year_pct,\n       count(*) filter (where t.top_level_comments < y.average_month)              as years_below,\n       count(*)                                                                    as years\nfrom threads t\njoin full_years y on y.year = extract(year from t.thread_month)::int\ngroup by 1, 2\norder by 1;"
+}

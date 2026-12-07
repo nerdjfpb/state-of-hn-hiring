@@ -1,0 +1,80 @@
+@import "tailwindcss";
+@import "./tally.css";
+
+/*
+ * Base values for the whole site. The look of the pages is the Tally design
+ * system in tally.css: a page opts in with class="tally" on its frame, which
+ * sets its own values for the names below (ink, accent, ...).
+ *
+ * The values here are what is left outside that frame: the page colour behind
+ * it while it loads, and the label review page under /dev.
+ */
+:root {
+  color-scheme: light;
+  --page: #f6f6ef;
+  --surface: #ffffff;
+  --ink: #000000;
+  --ink-2: #5a5a52;
+  --accent: #ff6600;
+  --accent-ink: #ad4500;
+  --good-ink: #0b6b3a;
+  --bad-ink: #a8261a;
+
+  /* The label review page (src/app/dev) uses these two names. */
+  --background: var(--page);
+  --foreground: var(--ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --page: #0d0d0b;
+    --surface: #191917;
+    --ink: #f2f2ea;
+    --ink-2: #a9a9a0;
+    --accent: #f96300;
+    --accent-ink: #ff8a3d;
+    --good-ink: #6fd3a0;
+    --bad-ink: #ff9486;
+  }
+}
+
+/* The names Tailwind makes classes from: text-ink, bg-accent, and so on. tally.css adds the rest. */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-good-ink: var(--good-ink);
+  --color-bad-ink: var(--bad-ink);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+}
+
+/* Digits of one width, so columns of numbers line up. Outside the Tally frame they are monospace; inside it they stay in the text face. */
+.num {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The hover readout of a chart. tally.css gives it its look. */
+.chart-tip {
+  border: 1px solid var(--ink);
+  background: var(--surface);
+}
+
+/* The arrow of a <details> is drawn by the summary itself, so hide the browser's own. */
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+summary::-webkit-details-marker {
+  display: none;
+}

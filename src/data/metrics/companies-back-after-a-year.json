@@ -1,0 +1,36 @@
+{
+  "id": "companies-back-after-a-year",
+  "title": "Who is back a year later",
+  "section": "Year over year",
+  "about": "Of the companies that posted in a month, how many posted again in the same month a year later, and how many at any time in the 12 months after. The same for roles: a role is \"still listed\" when the same company lists the same title in the same month a year later. Titles are compared as written, so this is a lower limit. complete is false while the newer thread is still open.",
+  "filters": [],
+  "time": "month",
+  "columns": [
+    "month",
+    "year_before",
+    "complete",
+    "companies_year_before",
+    "back_same_month",
+    "back_same_month_pct",
+    "back_within_12_months",
+    "back_within_12_months_pct",
+    "roles_year_before",
+    "roles_still_listed",
+    "roles_still_listed_pct"
+  ],
+  "rows": [
+    ["2026-01","2025-01",true,267,46,17.2,174,65.2,522,27,5.2],
+    ["2026-02","2025-02",true,381,63,16.5,236,61.9,777,40,5.1],
+    ["2026-03","2025-03",true,340,56,16.5,223,65.6,677,26,3.8],
+    ["2026-04","2025-04",true,290,49,16.9,200,69,626,20,3.2],
+    ["2026-05","2025-05",true,285,58,20.4,188,66,584,21,3.6],
+    ["2026-06","2025-06",true,343,52,15.2,215,62.7,745,26,3.5],
+    ["2026-07","2025-07",true,316,45,14.2,206,65.2,747,21,2.8],
+    ["2026-08","2025-08",true,289,40,13.8,187,64.7,659,14,2.1],
+    ["2026-09","2025-09",true,288,42,14.6,189,65.6,685,21,3.1],
+    ["2026-10","2025-10",true,329,40,12.2,192,58.4,732,19,2.6],
+    ["2026-11","2025-11",true,378,40,10.6,213,56.3,835,22,2.6],
+    ["2026-12","2025-12",false,359,36,10,197,54.9,809,14,1.7]
+  ],
+  "sql": "with company_months as (\n  select distinct company_key, month from role_facts where company_key is not null\n),\ntitles as (\n  select distinct company_key, lower(title) as title, month from role_facts where company_key is not null\n),\nmonth_pairs as (\n  select t.month, y.month as year_before, t.complete\n  from thread_months t\n  join thread_months y on y.month = (t.month - interval '1 year')::date\n),\ncompanies as (\n  select p.month,\n         count(*) as companies_year_before,\n         count(*) filter (where exists (\n           select 1 from company_months s where s.company_key = b.company_key and s.month = p.month)) as back_same_month,\n         count(*) filter (where exists (\n           select 1 from company_months s where s.company_key = b.company_key and s.month > p.year_before and s.month <= p.month)) as back_within_12_months\n  from month_pairs p\n  join company_months b on b.month = p.year_before\n  group by p.month\n),\nroles as (\n  select p.month,\n         count(*) as roles_year_before,\n         count(*) filter (where exists (\n           select 1 from titles s where s.company_key = b.company_key and s.title = b.title and s.month = p.month)) as roles_still_listed\n  from month_pairs p\n  join titles b on b.month = p.year_before\n  group by p.month\n)\nselect to_char(p.month, 'YYYY-MM')                                          as month,\n       to_char(p.year_before, 'YYYY-MM')                                    as year_before,\n       p.complete,\n       c.companies_year_before,\n       c.back_same_month,\n       round(100.0 * c.back_same_month / c.companies_year_before, 1)        as back_same_month_pct,\n       c.back_within_12_months,\n       round(100.0 * c.back_within_12_months / c.companies_year_before, 1)  as back_within_12_months_pct,\n       r.roles_year_before,\n       r.roles_still_listed,\n       round(100.0 * r.roles_still_listed / r.roles_year_before, 1)         as roles_still_listed_pct\nfrom month_pairs p\njoin companies c on c.month = p.month\njoin roles r on r.month = p.month\norder by 1;"
+}

@@ -1,0 +1,1625 @@
+{
+  "model": "claude-opus-5-5",
+  "prompt_version": "v5",
+  "schema_version": "0.4.0",
+  "created_at": "2026-12-05T15:20:25.241Z",
+  "effort": "low",
+  "split": "holdout",
+  "predictions": [
+    {
+      "id": 44482352,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "PermitFlow",
+          "url": "https://permitflow.com",
+          "description": "Software that streamlines construction permitting end-to-end, from research to submission and monitoring.",
+          "industry": "real_estate_construction"
+        },
+        "funding_stage": "series_a",
+        "yc_batch": "W22",
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Staff Software Engineer",
+            "role_family": "software_general",
+            "seniority": [
+              "staff_plus"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 200000,
+              "max": 275000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Fullstack Software Engineer",
+            "role_family": "full_stack",
+            "seniority": [],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 125000,
+              "max": 240000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Frontend Engineer",
+            "role_family": "frontend",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 125000,
+              "max": 240000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7610,
+        "output_tokens": 865,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 6703
+    },
+    {
+      "id": 45158357,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Thrivia",
+          "url": "https://thrivia.io",
+          "description": "Creator-led travel and experiences platform offering curated trips, retreats and events.",
+          "industry": "consumer"
+        },
+        "funding_stage": "pre_seed",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software Engineering (MERN + TS)",
+            "role_family": "full_stack",
+            "seniority": [
+              "intern"
+            ],
+            "employment_types": [
+              "internship"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "MongoDB",
+              "Express",
+              "React",
+              "Node.js",
+              "TypeScript"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Graphic Design",
+            "role_family": "design",
+            "seniority": [
+              "intern"
+            ],
+            "employment_types": [
+              "internship"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Influencer Marketing",
+            "role_family": "sales_marketing",
+            "seniority": [
+              "intern"
+            ],
+            "employment_types": [
+              "internship"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Founder’s Office (Ops/Strategy)",
+            "role_family": "other",
+            "seniority": [
+              "intern"
+            ],
+            "employment_types": [
+              "internship"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Entrepreneur-in-Residence (EIR)",
+            "role_family": "other",
+            "seniority": [
+              "intern"
+            ],
+            "employment_types": [
+              "internship"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7406,
+        "output_tokens": 1144,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 8577
+    },
+    {
+      "id": 47609680,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Innolitics",
+          "url": "https://innolitics.com",
+          "description": "Helps companies develop medical AI software and navigate FDA regulations.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Medical Device Software Engineer",
+            "role_family": "software_general",
+            "seniority": [],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Web/Mobile Medical Device Engineer",
+            "role_family": "full_stack",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Regulatory Affairs Specialist AI/ML SaMD",
+            "role_family": "other",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Physician-Scientist (MD or equivalent) – Biostatistics & ML Development for Medical Device AI",
+            "role_family": "ai_ml",
+            "seniority": [],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7386,
+        "output_tokens": 989,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 7630
+    },
+    {
+      "id": 48371773,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Tenki Cloud by Luxor Tech",
+          "url": "https://tenki.cloud/",
+          "description": "Compute platform powering code-review agents, isolated agent sandboxes and CI runner infrastructure.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Head of Developer Relations",
+            "role_family": "sales_marketing",
+            "seniority": [
+              "lead_manager"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [
+              {
+                "city": "San Francisco",
+                "country": "US"
+              }
+            ],
+            "remote_scope": "restricted",
+            "remote_regions": [
+              "US"
+            ],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "GitHub"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7579,
+        "output_tokens": 397,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3344
+    },
+    {
+      "id": 46208851,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "px dynamics GmbH",
+          "url": "https://www.pxdynamics.com/",
+          "description": "Builds trading signal products for short-term power trading of renewable and flexible assets in European markets.",
+          "industry": "climate_energy"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior System Engineer, Full Stack",
+            "role_family": "full_stack",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "hybrid"
+            ],
+            "locations": [
+              {
+                "city": "Berlin",
+                "country": "DE"
+              },
+              {
+                "city": "Cologne",
+                "country": "DE"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Hetzner",
+              "Linux",
+              "Python",
+              "Bash",
+              "PostgreSQL",
+              "TimescaleDB",
+              "Cloud"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7509,
+        "output_tokens": 435,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3685
+    },
+    {
+      "id": 48518968,
+      "output": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7357,
+        "output_tokens": 113,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 1461
+    },
+    {
+      "id": 43864877,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Slice Cheese Inc.",
+          "url": null,
+          "description": "Automates compliance with security frameworks like NIST CSF and CIS Controls to help customers find and fix vulnerabilities.",
+          "industry": "security"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Full Stack Engineer",
+            "role_family": "full_stack",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "hybrid"
+            ],
+            "locations": [
+              {
+                "city": "Tokyo",
+                "country": "JP"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "TypeScript",
+              "PostgreSQL",
+              "React"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7383,
+        "output_tokens": 390,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 4073
+    },
+    {
+      "id": 45801976,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Credit Genie",
+          "url": "https://creditgenie.com/",
+          "description": "Mobile-first financial wellness platform offering AI-driven insights, instant cash access and credit building.",
+          "industry": "fintech"
+        },
+        "funding_stage": "series_b",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software Engineering Manger, Mobile",
+            "role_family": "engineering_management",
+            "seniority": [
+              "lead_manager"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff Software Engineer",
+            "role_family": "software_general",
+            "seniority": [
+              "staff_plus"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Frontend Engineer",
+            "role_family": "frontend",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff Android Engineer",
+            "role_family": "mobile",
+            "seniority": [
+              "staff_plus"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Android"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff iOS Engineer",
+            "role_family": "mobile",
+            "seniority": [
+              "staff_plus"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "iOS"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Machine Learning Engineering Lead",
+            "role_family": "ai_ml",
+            "seniority": [
+              "lead_manager"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "Staff Software Engineer, ML",
+            "role_family": "ai_ml",
+            "seniority": [
+              "staff_plus"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "Senior Product Manager, Card",
+            "role_family": "product",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Head of Design",
+            "role_family": "design",
+            "seniority": [
+              "lead_manager"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Product Designer, Mobile",
+            "role_family": "design",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              },
+              {
+                "city": "Pittsburgh",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7977,
+        "output_tokens": 2667,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 18299
+    },
+    {
+      "id": 46879486,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Dialogica",
+          "url": null,
+          "description": "Builds a voice interface and planned AR smart-glasses assistant giving lawyers real-time intelligence and workflow control in litigation.",
+          "industry": "government_defense_legal"
+        },
+        "funding_stage": "seed",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Fullstack AI Agent Engineer",
+            "role_family": "full_stack",
+            "seniority": [],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "onsite"
+            ],
+            "locations": [
+              {
+                "city": "Santa Monica",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 120000,
+              "max": 160000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Go",
+              "Rust",
+              "SolidJS",
+              "LangChain",
+              "OpenAI",
+              "Anthropic",
+              "Gemini",
+              "AI Agents"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7578,
+        "output_tokens": 444,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 4479
+    },
+    {
+      "id": 48755610,
+      "output": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7143,
+        "output_tokens": 113,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 1468
+    },
+    {
+      "id": 43934127,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Schedo app",
+          "url": "https://schedo.app",
+          "description": "Scheduling SaaS app.",
+          "industry": "enterprise_saas"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "marketing specialist",
+            "role_family": "sales_marketing",
+            "seniority": [],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [],
+            "locations": [],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7102,
+        "output_tokens": 320,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3488
+    },
+    {
+      "id": 48751573,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "StatusPal",
+          "url": null,
+          "description": "Platform combining monitoring, incident response, and status pages for engineering and IT teams.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "required",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Founding GTM Lead",
+            "role_family": "sales_marketing",
+            "seniority": [
+              "lead_manager"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "restricted",
+            "remote_regions": [
+              "EUROPE"
+            ],
+            "timezone_requirement": "EU-overlapping timezone",
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 55000,
+              "max": 75000,
+              "currency": "EUR",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": true,
+            "stack_required": [],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7539,
+        "output_tokens": 382,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 4171
+    },
+    {
+      "id": 50717006,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Provectus",
+          "url": null,
+          "description": "AI/ML consultancy building production AI systems for banks, insurers and health systems.",
+          "industry": "ai_ml"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "required",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Forward Deployed AI Architect (Claude, AWS)",
+            "role_family": "ai_ml",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": 6,
+            "work_modes": [
+              "hybrid"
+            ],
+            "locations": [
+              {
+                "city": "New York",
+                "country": "US"
+              },
+              {
+                "city": "Philadelphia",
+                "country": "US"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "no",
+            "salary": {
+              "min": 180000,
+              "max": 250000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": false,
+            "bonus_mentioned": true,
+            "stack_required": [
+              "Claude",
+              "Claude Code",
+              "AWS",
+              "Python",
+              "TypeScript",
+              "AI Agents",
+              "MCP",
+              "Evals",
+              "RAG"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7661,
+        "output_tokens": 447,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3741
+    },
+    {
+      "id": 44557928,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Anvil",
+          "url": "https://anvil.works/jobs",
+          "description": "Open-source Python web framework, online code editor, GUI builder and hosting platform for building full-stack web apps.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Developer",
+            "role_family": "backend",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time",
+              "part_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "hybrid"
+            ],
+            "locations": [
+              {
+                "city": "Cambridge",
+                "country": "GB"
+              }
+            ],
+            "remote_scope": null,
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Clojure",
+              "JavaScript",
+              "Python",
+              "PostgreSQL",
+              "Containers"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7590,
+        "output_tokens": 397,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3768
+    },
+    {
+      "id": 49528044,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": "Biobase",
+          "url": "https://biobase.ai/careers",
+          "description": "Brokers biospecimens, whole slide images and clinical metadata, and builds healthcare-data agents on its datasets.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "required",
+        "company_stack": [
+          "Python",
+          "FastAPI",
+          "TypeScript",
+          "React",
+          "PostgreSQL",
+          "Azure"
+        ],
+        "roles": [
+          {
+            "title": "Senior Technical Product Engineer",
+            "role_family": "full_stack",
+            "seniority": [
+              "senior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "restricted",
+            "remote_regions": [
+              "US",
+              "CA"
+            ],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 150000,
+              "max": 230000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Python",
+              "FastAPI",
+              "TypeScript",
+              "React",
+              "PostgreSQL",
+              "Azure",
+              "AI Agents",
+              "Evals"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "Technical Product Engineer (Early Career)",
+            "role_family": "full_stack",
+            "seniority": [
+              "junior"
+            ],
+            "employment_types": [
+              "full_time"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "restricted",
+            "remote_regions": [
+              "US",
+              "CA"
+            ],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": {
+              "min": 90000,
+              "max": 170000,
+              "currency": "USD",
+              "period": "year"
+            },
+            "equity_mentioned": true,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Python",
+              "FastAPI",
+              "TypeScript",
+              "React",
+              "PostgreSQL",
+              "Azure",
+              "AI Agents"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7721,
+        "output_tokens": 728,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 5621
+    },
+    {
+      "id": 42583081,
+      "output": {
+        "is_job_post": true,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": "Builds tools that mod and extract data from the video game Football Manager.",
+          "industry": "media_gaming_entertainment"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "CONSULTANT/DEVELOPER",
+            "role_family": "software_general",
+            "seniority": [],
+            "employment_types": [
+              "contract"
+            ],
+            "years_experience_min": null,
+            "work_modes": [
+              "remote"
+            ],
+            "locations": [],
+            "remote_scope": "not_stated",
+            "remote_regions": [],
+            "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null,
+            "equity_mentioned": false,
+            "bonus_mentioned": false,
+            "stack_required": [
+              "Unity"
+            ],
+            "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      },
+      "stop_reason": "end_turn",
+      "usage": {
+        "input_tokens": 7362,
+        "output_tokens": 339,
+        "thinking_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0
+      },
+      "latency_ms": 3032
+    }
+  ]
+}

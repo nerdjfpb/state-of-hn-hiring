@@ -1,0 +1,32 @@
+{
+  "id": "thread-fill",
+  "title": "How fast a thread fills",
+  "section": "Year over year",
+  "about": "The share of a thread's job posts that have arrived by the end of each day, averaged over the finished threads, with the slowest and the fastest thread. Use it to judge a thread that is still open: if 80% of posts usually arrive by day 4, a 4-day-old thread is likely to end about a quarter larger.",
+  "filters": [],
+  "time": "none",
+  "columns": [
+    "day",
+    "arrived_pct",
+    "slowest_thread_pct",
+    "fastest_thread_pct",
+    "threads"
+  ],
+  "rows": [
+    [1,64.3,45.1,77.2,23],
+    [2,74.7,57.9,85.3,23],
+    [3,79.3,64.8,89.8,23],
+    [4,83.4,74,93.1,23],
+    [5,86.1,78.5,94.4,23],
+    [6,88.2,81.4,94.9,23],
+    [7,90.5,83.4,95.2,23],
+    [8,93,86.2,97.5,23],
+    [9,94.4,87.4,98.2,23],
+    [10,95.5,88.3,99.5,23],
+    [11,96.9,92.3,99.7,23],
+    [12,97.9,94.4,100,23],
+    [13,98.7,96.4,100,23],
+    [14,99.9,99.5,100,23]
+  ],
+  "sql": "with posts as (\n  select distinct f.month, f.hn_comment_id, f.posted_at - t.opened_at as age\n  from role_facts f\n  join thread_months t on t.month = f.month\n  where t.complete\n),\nper_thread as (\n  select p.month, d.day,\n         count(*) filter (where p.age <= d.day * interval '1 day')::numeric / count(*) as share\n  from posts p\n  cross join generate_series(1, 14) as d(day)\n  group by p.month, d.day\n)\nselect day,\n       round(100 * avg(share), 1)   as arrived_pct,\n       round(100 * min(share), 1)   as slowest_thread_pct,\n       round(100 * max(share), 1)   as fastest_thread_pct,\n       count(*)                     as threads\nfrom per_thread\ngroup by day\norder by day;"
+}

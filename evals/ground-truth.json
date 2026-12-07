@@ -1,0 +1,2588 @@
+{
+  "schema_version": "0.4.0",
+  "cases": [
+    {
+      "id": 44482352,
+      "url": "https://news.ycombinator.com/item?id=44482352",
+      "thread_month": "2025-07",
+      "tags": ["random", "multi-role", "salary"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "ai_signal is ai_product_only on all three roles: the post says AI and LLMs matter to the product, but no role is described as AI work.",
+        "A bare $ is labelled USD.",
+        "'Fullstack Software Engineer' has no level named, so seniority is empty."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "PermitFlow",
+          "url": "https://permitflow.com",
+          "description": "Software that streamlines construction permitting in the United States.",
+          "industry": "real_estate_construction"
+        },
+        "funding_stage": "series_a",
+        "yc_batch": "W22",
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Staff Software Engineer", "role_family": "software_general",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 200000, "max": 275000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Fullstack Software Engineer", "role_family": "full_stack",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 125000, "max": 240000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Frontend Engineer", "role_family": "frontend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 125000, "max": 240000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45158357,
+      "url": "https://news.ycombinator.com/item?id=45158357",
+      "thread_month": "2025-09",
+      "tags": ["random", "multi-role", "internship", "non-engineering"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "All five roles are internships. Titles are copied as the post writes them ('Software Engineering'), without adding 'Intern'.",
+        "'MERN + TS' is expanded into MongoDB, Express, React, Node.js and TypeScript. The name MERN is not stored: a stack view can be worked out from the combination.",
+        "'Very early stage' is read as no funding yet and labelled pre_seed.",
+        "REMOTE with no region and no location named anywhere in the post, so remote_scope is not_stated.",
+        "The team@ address counts as direct_email, so contact_type is both."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Thrivia",
+          "url": "https://thrivia.io",
+          "description": "Creator-led travel and experiences platform.",
+          "industry": "consumer"
+        },
+        "funding_stage": "pre_seed",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software Engineering", "role_family": "software_general",
+            "seniority": ["intern"], "employment_types": ["internship"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["MongoDB", "Express", "React", "Node.js", "TypeScript"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Graphic Design", "role_family": "design",
+            "seniority": ["intern"], "employment_types": ["internship"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Influencer Marketing", "role_family": "sales_marketing",
+            "seniority": ["intern"], "employment_types": ["internship"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Founder's Office (Ops/Strategy)", "role_family": "other",
+            "seniority": ["intern"], "employment_types": ["internship"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Entrepreneur-in-Residence (EIR)", "role_family": "other",
+            "seniority": ["intern"], "employment_types": ["internship"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44164766,
+      "url": "https://news.ycombinator.com/item?id=44164766",
+      "thread_month": "2025-06",
+      "tags": ["random", "multi-role", "visa"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Senior Systems Engineer' is software_general: there is no family for low-level or runtime work.",
+        "'Head of Propaganda (DevRel)' is other with seniority lead_manager because of 'Head of'.",
+        "'Systems Engineer - Developer Productivity' is software_general, like the other Systems Engineer role: only a title and a link are given, and the team name after the dash does not say what the work is.",
+        "'Software (Product) Engineer' is software_general; the product family means product management.",
+        "One role applies by email and the rest by link, so contact_type is both."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Bun",
+          "url": "https://bun.sh",
+          "description": "All-in-one toolkit for building, installing, running and testing JavaScript and TypeScript.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": "S19",
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software (Product) Engineer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["JavaScript", "TypeScript"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Senior Systems Engineer", "role_family": "software_general",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Head of Propaganda (DevRel)", "role_family": "other",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Engineering Manager", "role_family": "engineering_management",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Systems Engineer - Developer Productivity", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50756603,
+      "url": "https://news.ycombinator.com/item?id=50756603",
+      "thread_month": "2026-12",
+      "tags": ["random", "non-usd", "remote-restricted", "salary"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "The post has one role, so the 'Stack:' line describes that role: it goes in stack_required and company_stack is empty.",
+        "The 'Nice to have' list is skills and domains, not named technologies: it goes in nice_to_have_skills and stack_nice_to_have stays empty.",
+        "Performance pay sets bonus_mentioned. It is not equity and is left out of the salary numbers.",
+        "No company URL is written, only an email address, so url is null.",
+        "The email is written as 'name [at] domain [dot] com'; it counts as direct_email."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Fortech Engineering",
+          "url": null,
+          "description": "Engineering firm that designs building systems and is building software to capture how its engineers work.",
+          "industry": "real_estate_construction"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Full-Stack Software Developer", "role_family": "full_stack",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [{ "city": "Waterloo", "country": "CA" }],
+            "remote_scope": "restricted", "remote_regions": ["CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 100000, "max": 120000, "currency": "CAD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": true,
+            "stack_required": ["Python", "TypeScript", "React", "AG Grid", "PostgreSQL", "Three.js", "Git", "Docker"], "stack_nice_to_have": [],
+            "nice_to_have_skills": ["performance tuning for data-heavy web apps", "3D graphics", "computational geometry", "CAD/BIM data", "building science"],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48361362,
+      "url": "https://news.ycombinator.com/item?id=48361362",
+      "thread_month": "2026-06",
+      "tags": ["random", "non-engineering", "remote-restricted", "salary"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "industry is enterprise_saas, not ai_ml: the post calls it B2B presentation software in the 'AI industry'.",
+        "'GTM Engineer' is sales_marketing (go-to-market). It could also be argued as other.",
+        "Both roles are ai_product_only: an AI-branded company, non-AI roles.",
+        "Commission sets bonus_mentioned on Account Executive. The salary is base pay only.",
+        "No company URL is written (only job-board links), so url is null."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Beautiful.ai",
+          "url": null,
+          "description": "B2B SaaS presentation software.",
+          "industry": "enterprise_saas"
+        },
+        "funding_stage": "series_b",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Account Executive", "role_family": "sales_marketing",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 140000, "max": 240000, "currency": "USD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": true,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "GTM Engineer", "role_family": "sales_marketing",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 80000, "max": 120000, "currency": "USD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47224356,
+      "url": "https://news.ycombinator.com/item?id=47224356",
+      "thread_month": "2026-03",
+      "tags": ["hard", "non-job"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "A meta comment addressed to the moderator, not a job post. Everything else stays empty."
+      ],
+      "expected": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      }
+    },
+    {
+      "id": 48842857,
+      "url": "https://news.ycombinator.com/item?id=48842857",
+      "thread_month": "2026-07",
+      "tags": ["hard", "multi-role", "company-stack"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "Nine links give nine roles. 'Full Stack Engineer' and 'Full-Stack Engineer' are separate openings and are not merged.",
+        "Labels come from the post text only. The linked job descriptions are not opened, so most role fields are empty.",
+        "'Our stack includes ...' goes in company_stack, not on each role. 'AI technologies' is not a named technology and is left out.",
+        "'DevSecOps Engineer' is security. It could also be argued as devops_infra.",
+        "'Senior AI Engineer' is applied_ai. 'Data Scientist' is ai_product_only because the post does not say the role does ML work.",
+        "'Publicly traded' gives funding_stage public."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Riskified",
+          "url": null,
+          "description": "Publicly traded fintech building AI-powered fraud prevention for ecommerce brands.",
+          "industry": "fintech"
+        },
+        "funding_stage": "public",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": ["Scala", "Java", "Node.js", "React", "Kafka", "AWS", "Kubernetes", "Docker", "Python", "Terraform", "Databricks"],
+        "roles": [
+          {
+            "title": "DevSecOps Engineer", "role_family": "security",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Backend Engineer", "role_family": "backend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Full Stack Engineer", "role_family": "full_stack",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior AI Engineer", "role_family": "ai_ml",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "Senior Backend Engineer", "role_family": "backend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Full-Stack Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Full-Stack Engineer", "role_family": "full_stack",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Software Engineering Team Lead", "role_family": "engineering_management",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Data Scientist", "role_family": "data",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Lisbon", "country": "PT" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43254007,
+      "url": "https://news.ycombinator.com/item?id=43254007",
+      "thread_month": "2025-03",
+      "tags": ["hard", "non-usd", "salary", "multi-role"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Up to £150k' gives a max with no min. Shown as 'up to £150k'.",
+        "'+ 2%' is read as equity.",
+        "No employment type is written, so full_time is used.",
+        "industry is industrial_robotics_hardware (AI that controls greenhouses and factories). It could be argued as ai_ml.",
+        "'AI Simulation and Control Engineer' is core_ml; the Python backend role is ai_product_only."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Optimal",
+          "url": "https://www.optimal.ag",
+          "description": "AI agents that control critical infrastructure such as greenhouses, factories and datacenters.",
+          "industry": "industrial_robotics_hardware"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "AI Simulation and Control Engineer", "role_family": "ai_ml",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "London", "country": "GB" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": null, "max": 150000, "currency": "GBP", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "Backend Software Engineer (Python)", "role_family": "backend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "London", "country": "GB" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": null, "max": 150000, "currency": "GBP", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["Python"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45178034,
+      "url": "https://news.ycombinator.com/item?id=45178034",
+      "thread_month": "2025-09",
+      "tags": ["hard", "timezone", "non-engineering", "multi-role"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'US/UK time zones preferred' is a time-zone preference, not a place: it goes in timezone_requirement. No region or location is named, so remote_scope is not_stated.",
+        "'Forward-Deployed Engineer' is software_general. With Python, FastAPI, React and Postgres it could be argued as full_stack.",
+        "A generic 'cloud' is labelled Cloud. A named provider would replace it.",
+        "'Outcome Lead' is seniority lead_manager because of 'Lead' in the title.",
+        "No employment type is written, so full_time is used.",
+        "'Backed by leading investors' names no stage, so funding_stage is not_stated."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Hopkins PE",
+          "url": null,
+          "description": "AI agent for private equity deal teams.",
+          "industry": "fintech"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Forward-Deployed Engineer (FDE)", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": "US/UK time zones preferred",
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Python", "FastAPI", "React", "PostgreSQL", "Cloud"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "Embedded Analyst / Outcome Lead (Echo)", "role_family": "other",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": "US/UK time zones preferred",
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44869638,
+      "url": "https://news.ycombinator.com/item?id=44869638",
+      "thread_month": "2025-08",
+      "tags": ["hard", "part-time", "remote-restricted", "salary"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'3K ~ 5K/monthly' has no currency symbol. The role is US-only, so the currency is USD.",
+        "The post says nothing about what the company does, so description is null and industry is not_stated.",
+        "'JavaScript, Python, PHP or other' are given as examples; they are labelled as stack_required.",
+        "No level is named, so seniority is empty. 'Proven experience' and architecture knowledge are requirements, not a level."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Digolution",
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Talented Developer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["part_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 3000, "max": 5000, "currency": "USD", "period": "month" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["JavaScript", "Python", "PHP"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 42920833,
+      "url": "https://news.ycombinator.com/item?id=42920833",
+      "thread_month": "2025-02",
+      "tags": ["random", "no-title", "remote"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "No job title is given. 'Python backend developers' is copied from the sentence, plural as written.",
+        "'Chicago, IL / Remote' offers both: work_modes is remote and onsite, with Chicago in locations.",
+        "Remote names no region, but the company is in Chicago, so remote is restricted to US (the company's country).",
+        "Stack: Python is asked for; Linux and BPF are named as what the role works on. BPF is written with its common name, eBPF.",
+        "No level is named, so seniority is empty. (Until 2026-12-05 the must-have experience was read as senior; levels are no longer read from requirements.)"
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "yeet",
+          "url": "https://yeet.cx",
+          "description": "Builds a dynamic runtime on top of the Linux BPF subsystem.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Python backend developers", "role_family": "backend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote", "onsite"], "locations": [{ "city": "Chicago", "country": "US" }],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Python", "Linux", "eBPF"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43906129,
+      "url": "https://news.ycombinator.com/item?id=43906129",
+      "thread_month": "2025-05",
+      "tags": ["random", "profitable", "hybrid", "equity"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'We're post product-market fit, profitable' sets profitable_stated. No funding stage is named.",
+        "'Amsterdam, ON-SITE hybrid' is read as one arrangement, hybrid at the Amsterdam office, so work_modes is hybrid only. The alternative is hybrid plus onsite.",
+        "'Full-time (80-100%)' is labelled full_time only; part_time is not written.",
+        "contact_type is both: an application link, plus an email address given for questions. An email for questions counts the same as one for applying.",
+        "The only link is on a job board (recruitee) and the email domain does not count, so url is null.",
+        "ai_signal is applied_ai: the role builds an app with 'speech-to-text and machine learning ... deeply integrated'. The alternative is ai_product_only.",
+        "'A generous slice of equity' sets equity_mentioned. No technologies are named."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Attendi",
+          "url": null,
+          "description": "Speech-to-text tools that let healthcare professionals write their reports by voice.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Frontend-Focused Full-Stack Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Amsterdam", "country": "NL" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47609680,
+      "url": "https://news.ycombinator.com/item?id=47609680",
+      "thread_month": "2026-04",
+      "tags": ["random", "multi-role", "links-only", "non-engineering"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "Four linked openings, so four roles. The links are not opened, so most role fields are empty.",
+        "'Fully Remote' with no region and no location named, so remote_scope is not_stated for every role.",
+        "Industry is healthcare_bio (the field they work in), not agency_consulting (how they sell it), the same way as the Fortech case.",
+        "'Senior Web/Mobile Medical Device Engineer' covers two families; it is labelled full_stack. The alternatives are mobile or software_general.",
+        "'Physician-Scientist ... Biostatistics & ML Development' is labelled ai_ml with core_ml, because the title names ML development. The alternative family is data.",
+        "The company 'develops medical AI', so the other three roles are ai_product_only, including the regulatory role with 'AI/ML' in its title."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Innolitics",
+          "url": "https://innolitics.com",
+          "description": "Helps companies develop medical AI and get through FDA regulation.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Medical Device Software Engineer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Web/Mobile Medical Device Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Regulatory Affairs Specialist AI/ML SaMD", "role_family": "other",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Physician-Scientist (MD or equivalent) – Biostatistics & ML Development for Medical Device AI", "role_family": "ai_ml",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48371773,
+      "url": "https://news.ycombinator.com/item?id=48371773",
+      "thread_month": "2026-06",
+      "tags": ["random", "non-engineering", "remote-restricted"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "The name is kept as written, 'Tenki Cloud by Luxor Tech'. Tenki is the product and Luxor the company; the alternative is one of the two.",
+        "Developer relations is role_family other, the same way as the DevRel role in the Bun case.",
+        "'Remote (SF-based required ...)' is remote with a required place. remote_regions takes countries only, so it is US, with San Francisco in locations.",
+        "The product runs code-review agents and agent sandboxes, but this role is not AI work, so ai_signal is ai_product_only.",
+        "GitHub, YouTube and X are named as places to have an audience, not as a stack, so stack_required is empty."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Tenki Cloud by Luxor Tech",
+          "url": "https://tenki.cloud/",
+          "description": "Compute platform from Luxor that runs code-review agents and isolated agent sandboxes.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Head of Developer Relations", "role_family": "other",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46208851,
+      "url": "https://news.ycombinator.com/item?id=46208851",
+      "thread_month": "2025-12",
+      "tags": ["random", "bootstrapped", "hybrid", "stack"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'I do some consulting to bootstrap the company' is labelled bootstrapped. The alternative is pre_seed ('pretty early days').",
+        "No address or link for applying is written; the post says to email the founder through the address on the website. Labelled direct_email; the alternative is not_stated.",
+        "Industry is climate_energy (power trading for renewable assets). The alternative is fintech.",
+        "'Berlin/Cologne/Hybrid' is hybrid with two locations.",
+        "One role, so the 'Techstack' line goes on the role. 'postgres/timescale' is two technologies, and Hetzner is the named cloud provider.",
+        "The team has an ML engineer, but the company and this role are not described as AI, so ai_signal is none.",
+        "The '15 years experience' is the founder's own, not a requirement."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "px dynamics GmbH",
+          "url": "https://www.pxdynamics.com/",
+          "description": "Builds trading signals for short-term power trading in European markets.",
+          "industry": "climate_energy"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior System Engineer, Full Stack", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Berlin", "country": "DE" }, { "city": "Cologne", "country": "DE" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Linux", "Python", "Bash", "PostgreSQL", "TimescaleDB", "Hetzner"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48518968,
+      "url": "https://news.ycombinator.com/item?id=48518968",
+      "thread_month": "2026-06",
+      "tags": ["hard", "non-job", "job-seeker"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'SEEKING WORK': a developer offering their own services, laid out like a job post. Not a job post, so everything else stays empty."
+      ],
+      "expected": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      }
+    },
+    {
+      "id": 43875137,
+      "url": "https://news.ycombinator.com/item?id=43875137",
+      "thread_month": "2025-05",
+      "tags": ["hard", "non-job"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "A one-word comment ('cool!'). Not a job post, so everything else stays empty."
+      ],
+      "expected": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      }
+    },
+    {
+      "id": 49923964,
+      "url": "https://news.ycombinator.com/item?id=49923964",
+      "thread_month": "2026-10",
+      "tags": ["hard", "profitable", "bootstrapped", "remote-restricted"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'We're bootstrapped (no external capital whatsoever ...) and profitable' sets both funding_stage and profitable_stated.",
+        "'Lead Engineer' is an engineer, not a manager. The stack covers front end and back end (Rails, Go, React, GraphQL), so the family is full_stack. Seniority is lead_manager because of 'Lead'.",
+        "The only link is the jobs page on the company's own domain; it is used as the url, as written.",
+        "One role, so the 'modern tech stack' list goes on the role. 'd3' is written as D3.js.",
+        "'Remote (US/Canada only)' is restricted to US and CA."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Relevant Healthcare",
+          "url": "https://relevant.healthcare/jobs/",
+          "description": "Data platform that helps safety-net healthcare providers use their health-record data.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Lead Engineer", "role_family": "full_stack",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Rails", "TypeScript", "Go", "React", "GraphQL", "D3.js"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44434671,
+      "url": "https://news.ycombinator.com/item?id=44434671",
+      "thread_month": "2025-07",
+      "tags": ["hard", "multi-role", "years-experience", "nice-to-have", "remote-restricted"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Senior Frontend Engineer' works 'on our React Native apps', so its family is mobile (the day-to-day work), not frontend (the title).",
+        "'Senior Design Engineer' builds a design system from Figma files; it is labelled frontend. The alternatives are mobile or design.",
+        "Each role's 'Nice-to-have' line is split: technologies (Datadog; Storybook, Framer Motion) go in stack_nice_to_have, and 'passionate about bitcoin' and 'active user of Fold' go in nice_to_have_skills.",
+        "'Git Actions' is written as GitHub Actions, and 'Strong JS fundamentals' as JavaScript.",
+        "Figma is named in the Design Engineer's description, so it is in that role's stack_required.",
+        "'US residency (regulatory requirement)' restricts the place and says nothing about visas, so visa_sponsorship is not_stated.",
+        "'Competitive salary + equity' gives no number: salary is null and equity_mentioned is true. The 401k match is not a bonus.",
+        "contact_type is both: an email 'if you have questions', and an application link."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Fold",
+          "url": "https://foldapp.com",
+          "description": "Bitcoin payments and rewards app.",
+          "industry": "fintech"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Frontend Engineer", "role_family": "mobile",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": 5,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["React Native", "Redux", "TypeScript", "Jest", "JavaScript", "GitHub Actions"], "stack_nice_to_have": ["Datadog"],
+            "nice_to_have_skills": ["passionate about bitcoin", "active user of Fold"],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Senior Design Engineer", "role_family": "frontend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": 5,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["React Native", "TypeScript", "Figma"], "stack_nice_to_have": ["Storybook", "Framer Motion"],
+            "nice_to_have_skills": ["active user of Fold", "passionate about bitcoin"],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50732742,
+      "url": "https://news.ycombinator.com/item?id=50732742",
+      "thread_month": "2026-12",
+      "tags": ["hard", "no-visa", "non-usd", "salary", "no-pipes"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "No company name is written, only the URL huq.io, so the name is the domain with dots as spaces: 'Huq io'.",
+        "'£80k' is one figure, so min and max are both 80000, in GBP.",
+        "'No visa sponsorship' sets visa_sponsorship to no.",
+        "'2 days a week in London office' is hybrid in London.",
+        "Every technology named in the duties and the requirements is in stack_required (23 of them). 'REST' and 'CI/CD' are left out as practices, not technologies.",
+        "'a major cloud (GCP preferred)' is labelled GCP, because the platform is described as running on it (BigQuery, Dataflow).",
+        "'Google Workflows/Batch' is split into Google Workflows and Google Batch; 'Prisma/PostgreSQL' and 'Apache Beam/Dataflow' are split the same way.",
+        "Industry is enterprise_saas (location-data insights sold to customers). The alternative is other."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Huq io",
+          "url": "https://huq.io/",
+          "description": "Turns location signals into footfall, catchment and demographic insights for customers.",
+          "industry": "enterprise_saas"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Full Stack engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "London", "country": "GB" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "no",
+            "salary": { "min": 80000, "max": 80000, "currency": "GBP", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Next.js", "React", "TypeScript", "deck.gl", "Mapbox", "H3", "tRPC", "GraphQL", "Prisma", "PostgreSQL", "Python", "FastAPI", "Strawberry GraphQL", "BigQuery", "Apache Beam", "Dataflow", "dbt", "Airflow", "Google Workflows", "Google Batch", "SQL", "GCP", "Git"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 42587318,
+      "url": "https://news.ycombinator.com/item?id=42587318",
+      "thread_month": "2025-01",
+      "tags": ["random", "multi-role", "security", "remote"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "Three positions are described but four links are given: the security analyst position has two (security-analyst and lead-security-analyst). Two links are two roles, so there are four roles. The fourth title, 'Lead security analyst', is read from its link.",
+        "REMOTE with no region and no location named, so remote_scope is not_stated.",
+        "'Backend operations engineer' runs the SaaS services, so its family is devops_infra, not backend.",
+        "'AWS, Linux, Docker, and preferably Kubernetes': Kubernetes is nice to have."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Veridise",
+          "url": "https://veridise.com",
+          "description": "Security audits and automated analysis tools for smart contracts and zero-knowledge circuits.",
+          "industry": "security"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Tooling Software Engineer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Backend operations engineer", "role_family": "devops_infra",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["AWS", "Linux", "Docker"], "stack_nice_to_have": ["Kubernetes"],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Security analyst", "role_family": "security",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Lead security analyst", "role_family": "security",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43864877,
+      "url": "https://news.ycombinator.com/item?id=43864877",
+      "thread_month": "2025-05",
+      "tags": ["random", "bootstrapped", "hybrid", "visa"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'Permission to work in Japan (which we can help you with)' is read as visa help, so visa_sponsorship is yes.",
+        "'Many years of practice' gives no number, so years_experience_min is null.",
+        "The only link is a Notion job page, so url is null."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Slice Cheese Inc.",
+          "url": null,
+          "description": "Automates compliance with security frameworks such as NIST CSF and CIS Controls.",
+          "industry": "security"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Full Stack Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Tokyo", "country": "JP" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["TypeScript", "PostgreSQL", "React"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43556540,
+      "url": "https://news.ycombinator.com/item?id=43556540",
+      "thread_month": "2025-04",
+      "tags": ["random", "no-title", "profitable", "remote"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "No job title is given. 'engineers' is copied from 'hiring aggressively for engineers', as one role.",
+        "'We're profitable' sets profitable_stated.",
+        "Remote with no region and no location named, so remote_scope is not_stated.",
+        "The company is described as agentic AI and the role is not described, so ai_signal is ai_product_only.",
+        "None of the three links is the company's own site, so url is null."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Anima Health",
+          "url": null,
+          "description": "Healthcare company building agentic AI for personalised medicine.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "engineers", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46114474,
+      "url": "https://news.ycombinator.com/item?id=46114474",
+      "thread_month": "2025-12",
+      "tags": ["random", "multi-role", "design", "onsite"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'(ONSITE preference)' is labelled onsite: no other mode is named.",
+        "Six roles from the list, titles copied as written ('Software eng - backend').",
+        "AI is the product, so industry is ai_ml.",
+        "'AI Researcher' is core_ml and 'Software eng - AI' is applied_ai; neither is described. The other four roles are ai_product_only."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Aloe",
+          "url": "https://aloe.inc/company",
+          "description": "Builds a critical-thinking layer for AI agents: why they believe something and how confident they are.",
+          "industry": "ai_ml"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "AI Researcher", "role_family": "ai_ml",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "UX interaction designer", "role_family": "design",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "UX user experience researcher and designer", "role_family": "design",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Software eng - backend", "role_family": "backend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Software eng - AI", "role_family": "ai_ml",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "Software eng - front end", "role_family": "frontend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Vancouver", "country": "CA" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 49524835,
+      "url": "https://news.ycombinator.com/item?id=49524835",
+      "thread_month": "2026-09",
+      "tags": ["random", "multi-role", "hybrid", "management"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "Both roles are Team Leads, so both are engineering_management with seniority lead_manager. 'IT Support Team Lead' could also be argued as other.",
+        "'Hybrid from the NL | Netherlands' names a country but no city, so the location has a country only.",
+        "Haskell is named in the second title, so it is in that role's stack_required.",
+        "Industry is ecommerce_retail ('market your products online'). The alternative is enterprise_saas."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Channable",
+          "url": "https://www.channable.com/",
+          "description": "A fully integrated way to market products online.",
+          "industry": "ecommerce_retail"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "IT Support Team Lead", "role_family": "engineering_management",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": null, "country": "NL" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Team Lead- Haskell platform", "role_family": "engineering_management",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": null, "country": "NL" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Haskell"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44521939,
+      "url": "https://news.ycombinator.com/item?id=44521939",
+      "thread_month": "2025-07",
+      "tags": ["random", "remote", "onsite", "ai"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'NYC or Remote' offers both: remote and onsite. No region is named, and the company is in New York, so remote is restricted to US.",
+        "'Backed by Tier 1 institutional investors' names no stage, so funding_stage is not_stated.",
+        "The role applies 'breakthroughs in LLMs and spatial reasoning', so ai_signal is applied_ai. 'LLMs' is a kind of technology, not a named one, so stack_required is empty.",
+        "Industry is ecommerce_retail (a 3D engine 'built for commerce'). The alternative is ai_ml."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Bond Studio AI",
+          "url": null,
+          "description": "Turns physical spaces into real-time 3D environments for commerce, using computer vision and AI.",
+          "industry": "ecommerce_retail"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software Engineer, Backend", "role_family": "backend",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote", "onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46599317,
+      "url": "https://news.ycombinator.com/item?id=46599317",
+      "thread_month": "2026-01",
+      "tags": ["random", "remote-restricted", "regions"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'REMOTE (Europe, Africa, W Asia)' is labelled EUROPE, AFRICA and MIDDLE_EAST (the closest name for West Asia). The alternative is the single region EMEA.",
+        "The only link is the vacancies page on the company's own domain; it is used as the url.",
+        "PHP is named in the title, so it is in stack_required."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Eleshop",
+          "url": "https://www.eleshop.nl/vacatures.html",
+          "description": "Supplier of test, measurement and soldering equipment.",
+          "industry": "ecommerce_retail"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior PHP Full-stack engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["EUROPE", "AFRICA", "MIDDLE_EAST"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["PHP"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43249848,
+      "url": "https://news.ycombinator.com/item?id=43249848",
+      "thread_month": "2025-03",
+      "tags": ["random", "non-engineering", "onsite"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Head of Data Operations' manages para-legal writers, support teams and data analysts. It is labelled other, not data, because the work is running operations. Seniority is lead_manager ('Head of').",
+        "The company is 'Enterprise AI', but this role does not build AI, so ai_signal is ai_product_only.",
+        "The only link is a job board (Wellfound), so url is null."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Truetax",
+          "url": null,
+          "description": "Enterprise AI for government tax administrators.",
+          "industry": "government_defense_legal"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Head of Data Operations", "role_family": "other",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45096644,
+      "url": "https://news.ycombinator.com/item?id=45096644",
+      "thread_month": "2025-09",
+      "tags": ["random", "no-visa", "onsite", "research"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'We are unable to offer visa sponsorship at this time' sets visa_sponsorship to no.",
+        "'Member of Technical Staff', half research and half engineering, is labelled software_general.",
+        "The post never says AI or ML (it says 'Turing Tests' and 'bot detection'), so ai_signal is none. The alternative is core_ml, for the research half."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Roundtable",
+          "url": "https://roundtable.ai",
+          "description": "Builds proof-of-human checks: bot detection, fraud prevention and continuous authentication.",
+          "industry": "security"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Member of Technical Staff", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "San Francisco", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "no",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["JavaScript", "Node.js", "Python"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46110204,
+      "url": "https://news.ycombinator.com/item?id=46110204",
+      "thread_month": "2025-12",
+      "tags": ["random", "multi-role", "salary", "equity", "location-only"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'NYC' is given with no remote, hybrid or onsite word, so work_modes is onsite (the agreed default).",
+        "Two roles: the Senior Product Engineer, and 'an applied AI engineer' added in the last line. The salary and equity in the header are labelled on the first role only.",
+        "The 'Stack:' line sits inside the Senior Product Engineer's description, so it is that role's stack_required and company_stack is empty. 'Background Workers' is not a named technology.",
+        "'Product Engineer' ships 'across the stack', so the family is full_stack, not product.",
+        "AI agents are the product, so industry is ai_ml.",
+        "stack: AI Agents from the duties (\"own the end-to-end agent experience\") (0.4.0 rule)."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "The General Intelligence Company",
+          "url": "https://cofounder.co",
+          "description": "Builds Cofounder, an autonomous agent platform that runs business workflows end to end.",
+          "industry": "ai_ml"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Product Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 260000, "max": 300000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["React", "Next.js", "TypeScript", "Python", "FastAPI", "PostgreSQL", "AI Agents"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "applied AI engineer", "role_family": "ai_ml",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 43904936,
+      "url": "https://news.ycombinator.com/item?id=43904936",
+      "thread_month": "2025-05",
+      "tags": ["random", "years-experience", "stack", "location-only"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Berlin' is given with no remote, hybrid or onsite word, so work_modes is onsite (the agreed default).",
+        "'Sr Frontend / Fullstack' names two families. It is labelled frontend, because 'you'd be joining the FE team'. The alternative is full_stack.",
+        "'4+ years of experience' sets years_experience_min to 4.",
+        "Stack: what is asked for (TypeScript, Webpack, Vite) plus what 'the site is built with' (Vue, Node.js, GraphQL, Go, Kubernetes). 'A modern JS framework' names no technology, so JavaScript is not listed. The back-end technologies are included because the role is said to work down to them."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "JustWatch",
+          "url": "https://www.justwatch.com",
+          "description": "Streaming guide and data-driven marketing for the entertainment business.",
+          "industry": "media_gaming_entertainment"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Sr Frontend / Fullstack", "role_family": "frontend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": 4,
+            "work_modes": ["onsite"], "locations": [{ "city": "Berlin", "country": "DE" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["TypeScript", "Webpack", "Vite", "Vue", "Node.js", "GraphQL", "Go", "Kubernetes"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50342430,
+      "url": "https://news.ycombinator.com/item?id=50342430",
+      "thread_month": "2026-11",
+      "tags": ["random", "profitable", "salary", "bonus", "remote-restricted"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'√ PROFITABLE' sets profitable_stated. 'Not chasing ... targets set by VCs' names no stage, so funding_stage is not_stated.",
+        "'Profit sharing' sets bonus_mentioned; 'equity' sets equity_mentioned.",
+        "The role works on 'the systems and AI infrastructure', so ai_signal is applied_ai. The alternative is ai_product_only.",
+        "'Strong React and backend experience': React is the only named technology.",
+        "Industry is media_gaming_entertainment (tools for authors). The alternatives are consumer or ai_ml."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Sudowrite",
+          "url": "https://sudowrite.com",
+          "description": "AI writing tools for fiction authors.",
+          "industry": "media_gaming_entertainment"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Mobile Developer", "role_family": "mobile",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 160000, "max": 180000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": true,
+            "stack_required": ["React"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 45801976,
+      "url": "https://news.ycombinator.com/item?id=45801976",
+      "thread_month": "2025-11",
+      "tags": ["random", "multi-role", "links-only", "series-b"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "Ten linked openings, so ten roles. Titles are copied as written, including the typo 'Manger'.",
+        "'We recently raised our Series B' sets funding_stage.",
+        "'Machine Learning Engineering Lead' is an engineer who leads, so its family is ai_ml, with seniority lead_manager. 'Software Engineering Manger' is engineering_management.",
+        "Android and iOS are named in two titles, so they are in those roles' stack_required.",
+        "The company 'leverages artificial intelligence'. The two ML roles are core_ml; the other eight are ai_product_only."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Credit Genie",
+          "url": "https://creditgenie.com/",
+          "description": "Mobile-first financial wellness platform with instant cash access and credit building.",
+          "industry": "fintech"
+        },
+        "funding_stage": "series_b",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Software Engineering Manger, Mobile", "role_family": "engineering_management",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff Software Engineer", "role_family": "software_general",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Frontend Engineer", "role_family": "frontend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff Android Engineer", "role_family": "mobile",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Android"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Staff iOS Engineer", "role_family": "mobile",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["iOS"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Machine Learning Engineering Lead", "role_family": "ai_ml",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "Staff Software Engineer, ML", "role_family": "ai_ml",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "core_ml"
+          },
+          {
+            "title": "Senior Product Manager, Card", "role_family": "product",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Head of Design", "role_family": "design",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          },
+          {
+            "title": "Senior Product Designer, Mobile", "role_family": "design",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "New York", "country": "US" }, { "city": "Philadelphia", "country": "US" }, { "city": "Pittsburgh", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46879486,
+      "url": "https://news.ycombinator.com/item?id=46879486",
+      "thread_month": "2026-02",
+      "tags": ["random", "seed", "salary", "equity", "ai"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'Seed stage ($2.3M raised)' sets funding_stage.",
+        "'Fullstack AI Agent Engineer' is labelled full_stack, with the AI part carried by ai_signal applied_ai. The alternative family is ai_ml.",
+        "Stack: 'Go, Rust, and/or SolidJS', LangChain from the role description, and the three model providers named in the requirements.",
+        "No company site is written (only an email address), so url is null.",
+        "stack: AI Agents from the title (0.4.0 rule)."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Dialogica",
+          "url": null,
+          "description": "Voice interface, and later AR glasses, that give litigation lawyers real-time help.",
+          "industry": "government_defense_legal"
+        },
+        "funding_stage": "seed",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Fullstack AI Agent Engineer", "role_family": "full_stack",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Santa Monica", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 120000, "max": 160000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["Go", "Rust", "SolidJS", "LangChain", "OpenAI", "Anthropic", "Gemini", "AI Agents"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44160978,
+      "url": "https://news.ycombinator.com/item?id=44160978",
+      "thread_month": "2025-06",
+      "tags": ["random", "remote", "nice-to-have"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'US | REMOTE (anywhere)': 'anywhere' is stated, so remote_scope is worldwide. 'US' is where the company is, kept in locations.",
+        "'Primarily with a backend focus' makes the family backend.",
+        "'Bonus points if you have ... identity/SSO standards and/or Django/Python': Django and Python go in stack_nice_to_have, and the standards in nice_to_have_skills."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Authentik Security",
+          "url": "https://goauthentik.io",
+          "description": "Company behind authentik, an open-source identity provider.",
+          "industry": "security"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Engineer", "role_family": "backend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [{ "city": null, "country": "US" }],
+            "remote_scope": "worldwide", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": ["Django", "Python"],
+            "nice_to_have_skills": ["identity/SSO standards"],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50723233,
+      "url": "https://news.ycombinator.com/item?id=50723233",
+      "thread_month": "2026-12",
+      "tags": ["hard", "non-job", "meta"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "A comment about the thread itself. Not a job post, so everything else stays empty."
+      ],
+      "expected": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      }
+    },
+    {
+      "id": 48755610,
+      "url": "https://news.ycombinator.com/item?id=48755610",
+      "thread_month": "2026-07",
+      "tags": ["hard", "non-job", "advert"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "Someone presenting a job-search site they built. It mentions salary and visas but offers no job. Not a job post."
+      ],
+      "expected": {
+        "is_job_post": false,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": []
+      }
+    },
+    {
+      "id": 43934127,
+      "url": "https://news.ycombinator.com/item?id=43934127",
+      "thread_month": "2025-05",
+      "tags": ["hard", "minimal", "no-name", "non-engineering"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "Two lines, but it is a job post: one role, 'marketing specialist'.",
+        "No company name is written, only the URL schedo.app, so the name is 'Schedo app'.",
+        "'Reach out to me' gives no address or link, so contact_type is not_stated.",
+        "No location and no work mode are given, so both are empty."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Schedo app",
+          "url": "https://schedo.app",
+          "description": "Scheduling SaaS app.",
+          "industry": "enterprise_saas"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "not_stated",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "marketing specialist", "role_family": "sales_marketing",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": [], "locations": [],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44435622,
+      "url": "https://news.ycombinator.com/item?id=44435622",
+      "thread_month": "2025-07",
+      "tags": ["hard", "years-experience", "nice-to-have", "lead", "hybrid"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'Lead Software Engineer' is an engineer, not a manager, and the work is Go microservices, SQL and cloud, so the family is backend. It is a 'player-coach' role that asks for 3–5 years managing teams, so engineering_management is the alternative.",
+        "'3–5 years' sets years_experience_min to 3.",
+        "'Remote first & Hybrid (US, Dallas area)': remote and hybrid, Dallas in locations, remote restricted to US.",
+        "'(Experience with Node.js is a plus)' puts Node.js in stack_nice_to_have.",
+        "The cloud services listed in brackets (EKS, EC2, S3 ...) are each in stack_required, next to AWS and GCP. The alternative is to keep only the providers."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "JustPark",
+          "url": null,
+          "description": "Parking platform for drivers and for venues and parking operators.",
+          "industry": "logistics_transportation"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Lead Software Engineer", "role_family": "backend",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": 3,
+            "work_modes": ["remote", "hybrid"], "locations": [{ "city": "Dallas", "country": "US" }],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Go", "SQL", "AWS", "EKS", "EC2", "S3", "IAM", "Cognito", "Lambda", "RDS", "GCP", "GKE"], "stack_nice_to_have": ["Node.js"],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 48751573,
+      "url": "https://news.ycombinator.com/item?id=48751573",
+      "thread_month": "2026-07",
+      "tags": ["hard", "non-usd", "salary", "bonus", "equity", "timezone", "non-engineering"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'€55–75k base + uncapped commission (~€100–140k+ OTE)': the base is the salary, in EUR. Commission sets bonus_mentioned and is left out of the numbers.",
+        "'1–2.5% founding equity' sets equity_mentioned.",
+        "'REMOTE (Europe / EU-overlapping timezone)' is labelled restricted to EUROPE, with 'EU-overlapping timezone' in timezone_requirement. Strictly it also accepts people outside Europe on a similar clock.",
+        "'Profitable, and bootstrapped (no VC ...)' sets both funding_stage and profitable_stated.",
+        "'Lean on AI to punch above your weight' is using AI tools, not building with them, so ai_signal is none.",
+        "ai_tool_use: \"lean on AI to punch above your weight\" is said of the candidate (\"You'd ...\"), so required. Judgement call: no tool is named."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "StatusPal",
+          "url": null,
+          "description": "Monitoring, incident response and status pages in one platform for engineering and IT teams.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "required",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Founding GTM Lead", "role_family": "sales_marketing",
+            "seniority": ["lead_manager"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["EUROPE"], "timezone_requirement": "EU-overlapping timezone",
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 55000, "max": 75000, "currency": "EUR", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": true,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 49926511,
+      "url": "https://news.ycombinator.com/item?id=49926511",
+      "thread_month": "2026-10",
+      "tags": ["hard", "two-currencies", "salary", "no-visa", "years-experience", "remote-restricted"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "Two pay ranges in two currencies ('$185K–$220K USD / $155K–$185K CAD'). The label holds one, so the USD range is used.",
+        "'No sponsorship' sets visa_sponsorship to no. '10+ years' sets years_experience_min to 10.",
+        "The name is kept as written, 'Mozilla / Thunderbird / Thunderbolt', as in the Tenki case.",
+        "'LLMs, RAG, agents' are kinds of technology, not named ones, so stack_required is empty.",
+        "The 'Bonus:' items are not technologies, so they are in nice_to_have_skills.",
+        "The links are a GitHub repository and a job board, so url is null.",
+        "stack: \"RAG, agents\" are in the requirements, so RAG and AI Agents count (0.4.0 rule). LLMs and retrieval do not."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Mozilla / Thunderbird / Thunderbolt",
+          "url": null,
+          "description": "Team at the company behind Thunderbird, building Thunderbolt, an open-source AI product for organisations.",
+          "industry": "ai_ml"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Staff Product Engineer, Enterprise AI", "role_family": "full_stack",
+            "seniority": ["staff_plus"], "employment_types": ["full_time"], "years_experience_min": 10,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "no",
+            "salary": { "min": 185000, "max": 220000, "currency": "USD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["RAG", "AI Agents"], "stack_nice_to_have": [],
+            "nice_to_have_skills": ["self-hosted or regulated deployments", "EU AI Act / GDPR / SOC 2 familiarity"],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50717006,
+      "url": "https://news.ycombinator.com/item?id=50717006",
+      "thread_month": "2026-12",
+      "tags": ["hard", "no-visa", "salary", "bonus", "hybrid", "consulting", "years-experience"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "'$180k-$250k base + bonus, OTE up to $300k': the base is the salary; the bonus sets bonus_mentioned.",
+        "Industry is agency_consulting: the post calls the company a consultancy and it serves several industries.",
+        "Locations has New York only (the office). 'Open to NYC metro, NJ, CT, Philadelphia area' is where a candidate may live.",
+        "'6+ years' sets years_experience_min to 6.",
+        "Stack: Claude and AWS from the title, plus MCP, Claude Code, Python and TypeScript from the text.",
+        "ai_tool_use: \"hands-on with Claude and Claude Code\" is under \"Looking for\", so required.",
+        "stack: AI Agents and Evals from the duties (\"agentic workflows\", \"eval suites\") (0.4.0 rule)."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Provectus",
+          "url": null,
+          "description": "AI/ML consultancy that builds production AI systems for banks, insurers and health systems.",
+          "industry": "agency_consulting"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "required",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Forward Deployed AI Architect (Claude, AWS)", "role_family": "ai_ml",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": 6,
+            "work_modes": ["hybrid"], "locations": [{ "city": "New York", "country": "US" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "no",
+            "salary": { "min": 180000, "max": 250000, "currency": "USD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": true,
+            "stack_required": ["Claude", "AWS", "MCP", "Claude Code", "Python", "TypeScript", "AI Agents", "Evals"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 44557928,
+      "url": "https://news.ycombinator.com/item?id=44557928",
+      "thread_month": "2025-07",
+      "tags": ["hard", "visa", "profitable", "bootstrapped", "part-time", "hybrid"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "The header says 'ONSITE' and the text says 'We work hybrid (in the office Tue-Thu ...)'. It is labelled hybrid only, as in the Attendi case.",
+        "'VISA' in the header sets visa_sponsorship to yes.",
+        "'Full-time/part-time/flexible' is full_time and part_time.",
+        "'An experienced all-rounder ... with a focus on the back-end' makes the family backend.",
+        "The founder's email is 'in my profile', not in the post, so contact_type is application_link only.",
+        "One role, so 'Our stack is mostly ...' goes on the role. 'Container tools' names no technology."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Anvil",
+          "url": "https://anvil.works",
+          "description": "Open-source framework and hosting platform for building full-stack web apps in Python.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "bootstrapped",
+        "yc_batch": null,
+        "profitable_stated": true,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Developer", "role_family": "backend",
+            "seniority": ["senior"], "employment_types": ["full_time", "part_time"], "years_experience_min": null,
+            "work_modes": ["hybrid"], "locations": [{ "city": "Cambridge", "country": "GB" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "yes",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Clojure", "JavaScript", "Python", "PostgreSQL"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50420399,
+      "url": "https://news.ycombinator.com/item?id=50420399",
+      "thread_month": "2026-11",
+      "tags": ["hard", "hourly", "part-time", "contract", "remote-restricted"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'$30–$100 per hour equivalent, paid per accepted task' is labelled as an hourly salary.",
+        "'Part-time' and 'Independent contractor' give two employment types: part_time and contract.",
+        "The languages are given as examples ('... or similar'); they are labelled as stack_required, as in the Digolution case.",
+        "The 'Helpful:' items are skills, not technologies, so they are in nice_to_have_skills.",
+        "The role writes tasks that train AI and needs no AI experience, so ai_signal is ai_product_only.",
+        "The application link is on the company's own domain, so its site is used as the url."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "OpenTrain AI",
+          "url": "https://app.opentrain.ai",
+          "description": "Connects experienced professionals with paid, part-time AI training work.",
+          "industry": "ai_ml"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Backend Engineer, AI Coding Task Design", "role_family": "backend",
+            "seniority": [], "employment_types": ["part_time", "contract"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 30, "max": 100, "currency": "USD", "period": "hour" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Python", "Java", "Node.js", "Go", "Rust", "TypeScript", "C++"], "stack_nice_to_have": [],
+            "nice_to_have_skills": ["application security", "secure coding", "vulnerability assessment", "penetration testing", "OWASP/CWE", "security-focused code review"],
+            "ai_signal": "ai_product_only"
+          }
+        ]
+      }
+    },
+    {
+      "id": 50427828,
+      "url": "https://news.ycombinator.com/item?id=50427828",
+      "thread_month": "2026-11",
+      "tags": ["hard", "hourly", "worldwide", "non-engineering"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'REMOTE (Worldwide)' is stated, so remote_scope is worldwide.",
+        "The pay is given twice: '$10 -$13 per hour' in the header and '$10.35 – $13.95 / hour' in the text. The exact figures from the text are used.",
+        "The title is taken from the header ('Digital Sales Specialist'); the text calls it 'Digital Sales & Communications Specialist'.",
+        "The post does not say what the company does, so description is null and industry is not_stated.",
+        "No employment type is written, so full_time is used, even though the pay is hourly."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Tecla IO",
+          "url": null,
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Digital Sales Specialist", "role_family": "sales_marketing",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "worldwide", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 10.35, "max": 13.95, "currency": "USD", "period": "hour" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47723777,
+      "url": "https://news.ycombinator.com/item?id=47723777",
+      "thread_month": "2026-04",
+      "tags": ["hard", "recruiter", "salary", "bonus", "no-visa", "timezone", "non-engineering"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "A recruiter hiring for a client that is not named. The name is the one written, 'Engineering Square'; industry and funding_stage describe the client ('a Series A legal tech startup').",
+        "Six openings of the same role are one role.",
+        "'1-2 years' of experience sets years_experience_min to 1. No level is named, so seniority is empty.",
+        "'Remote (West Coast hours)' is a time-zone requirement, not a place. No region or location is named, so remote_scope is not_stated.",
+        "'$55K-$70K + OTE $85K-$100K + Equity': the base is the salary; OTE sets bonus_mentioned.",
+        "HubSpot and ZoomInfo are named tools, so they are in stack_required."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Engineering Square",
+          "url": null,
+          "description": "Recruiter hiring for a client, a Series A legal tech startup.",
+          "industry": "government_defense_legal"
+        },
+        "funding_stage": "series_a",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Business Development Representative", "role_family": "sales_marketing",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": 1,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": "West Coast hours",
+            "visa_sponsorship": "no",
+            "salary": { "min": 55000, "max": 70000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": true,
+            "stack_required": ["HubSpot", "ZoomInfo"], "stack_nice_to_have": [],
+            "nice_to_have_skills": ["Legal tech, fintech, compliance, or HR tech background"],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 49528044,
+      "url": "https://news.ycombinator.com/item?id=49528044",
+      "thread_month": "2026-09",
+      "tags": ["hard", "multi-role", "salary", "junior", "company-stack", "remote-restricted"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "Two roles with one pay range each: '$150–230k / $90–170k' in the order the roles are listed.",
+        "'Early Career' is labelled junior.",
+        "The platform stack (Python/FastAPI, TypeScript/React, Postgres, Azure) is written inside the senior role's description, so it is on that role only. The other role says 'same territory' and names nothing.",
+        "'We build with Claude Code every day' is said about the whole team in a post with two roles, so Claude Code is in company_stack.",
+        "'Product Engineer' is engineering work across the platform, so the family is full_stack, not product.",
+        "Both roles work on the company's agents, so ai_signal is applied_ai.",
+        "An email address and a careers link are both given, so contact_type is both.",
+        "ai_tool_use: \"expect you to become both fluent with it\" is asked of the candidate, so required.",
+        "stack: AI Agents and Evals from the duties of the senior role; AI Agents for the second role (\"the agents we run\") (0.4.0 rule)."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Biobase",
+          "url": "https://biobase.ai/careers",
+          "description": "Brokers biospecimens, slide images and clinical metadata, and builds healthcare-data agents on top.",
+          "industry": "healthcare_bio"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "both",
+        "ai_tool_use": "required",
+        "company_stack": ["Claude Code"],
+        "roles": [
+          {
+            "title": "Senior Technical Product Engineer", "role_family": "full_stack",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 150000, "max": 230000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["Python", "FastAPI", "TypeScript", "React", "PostgreSQL", "Azure", "AI Agents", "Evals"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          },
+          {
+            "title": "Technical Product Engineer (Early Career)", "role_family": "full_stack",
+            "seniority": ["junior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["US", "CA"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 90000, "max": 170000, "currency": "USD", "period": "year" }, "equity_mentioned": true, "bonus_mentioned": false,
+            "stack_required": ["AI Agents"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "applied_ai"
+          }
+        ]
+      }
+    },
+    {
+      "id": 47606145,
+      "url": "https://news.ycombinator.com/item?id=47606145",
+      "thread_month": "2026-04",
+      "tags": ["hard", "series-c", "salary", "nice-to-have", "regions"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'$80k-$110k+ (can go higher)' is labelled with both numbers, 80000 to 110000. The alternative is min only, because the top is open.",
+        "'Recently raised $51M Series C' sets funding_stage.",
+        "'We're looking for backend developers' makes the family backend.",
+        "Go and AWS are what the back end uses. The tools after 'Ideally you'd have experience ...' go in stack_nice_to_have.",
+        "The tools in the first paragraph (OpenTofu, Terragrunt ...) are what the product supports, not the role's stack, so they are left out."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "Spacelift",
+          "url": "https://spacelift.io",
+          "description": "Orchestration and collaboration platform for Infrastructure-as-Code.",
+          "industry": "developer_tools"
+        },
+        "funding_stage": "series_c",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Senior Software Engineer", "role_family": "backend",
+            "seniority": ["senior"], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "restricted", "remote_regions": ["EUROPE"], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": { "min": 80000, "max": 110000, "currency": "USD", "period": "year" }, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Go", "AWS"], "stack_nice_to_have": ["Terraform", "Pulumi", "Ansible", "CloudFormation", "Kubernetes", "SaltStack"],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 46118858,
+      "url": "https://news.ycombinator.com/item?id=46118858",
+      "thread_month": "2025-12",
+      "tags": ["hard", "yc", "links-only", "minimal", "multi-role"],
+      "status": "verified",
+      "split": "tune",
+      "notes": [
+        "'(YC F24)' sets yc_batch to F24.",
+        "Two roles are named. 'Other roles' is a link to more openings, not a role.",
+        "'Founding' is not a seniority level, so the designer's seniority is empty.",
+        "The post does not say what the company does, so description is null and industry is not_stated.",
+        "The links are on the company's own domain (hi.telli.com), so the last one is used as the url."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": "telli",
+          "url": "https://hi.telli.com/join-us",
+          "description": null,
+          "industry": "not_stated"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": "F24",
+        "profitable_stated": false,
+        "contact_type": "application_link",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "Founding Designer", "role_family": "design",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Berlin", "country": "DE" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          },
+          {
+            "title": "Software Engineer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["full_time"], "years_experience_min": null,
+            "work_modes": ["onsite"], "locations": [{ "city": "Berlin", "country": "DE" }],
+            "remote_scope": null, "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": [], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    },
+    {
+      "id": 42583081,
+      "url": "https://news.ycombinator.com/item?id=42583081",
+      "thread_month": "2025-01",
+      "tags": ["hard", "contract", "no-name", "remote"],
+      "status": "verified",
+      "split": "holdout",
+      "notes": [
+        "No company name and no company URL are written (only an email address), so name and url are null.",
+        "The title is copied from the sentence, 'consultant Unity developer'. The header has 'CONSULTANT/DEVELOPER'.",
+        "The hire starts as consultancy, so employment_types is contract. Full-time is mentioned only as a later possibility.",
+        "'100% remote' with no region and no location named, so remote_scope is not_stated.",
+        "'A Unity expert' is not a named level, so seniority is empty. The alternative is senior."
+      ],
+      "expected": {
+        "is_job_post": true,
+        "company": {
+          "name": null,
+          "url": null,
+          "description": "Relies on modding and extracting data from the video game Football Manager.",
+          "industry": "media_gaming_entertainment"
+        },
+        "funding_stage": "not_stated",
+        "yc_batch": null,
+        "profitable_stated": false,
+        "contact_type": "direct_email",
+        "ai_tool_use": "not_stated",
+        "company_stack": [],
+        "roles": [
+          {
+            "title": "consultant Unity developer", "role_family": "software_general",
+            "seniority": [], "employment_types": ["contract"], "years_experience_min": null,
+            "work_modes": ["remote"], "locations": [],
+            "remote_scope": "not_stated", "remote_regions": [], "timezone_requirement": null,
+            "visa_sponsorship": "not_stated",
+            "salary": null, "equity_mentioned": false, "bonus_mentioned": false,
+            "stack_required": ["Unity"], "stack_nice_to_have": [],
+            "nice_to_have_skills": [],
+            "ai_signal": "none"
+          }
+        ]
+      }
+    }
+  ]
+}

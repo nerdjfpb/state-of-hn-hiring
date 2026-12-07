@@ -1,0 +1,32 @@
+{
+  "name": "ai-tools",
+  "about": "26 posts that are not in ground-truth.json, picked from a text search for AI tool words (Cursor, Copilot, Claude Code, AI-native ...). The 34 tuning posts hold no post that talks about using AI tools, so ai_tool_use cannot be measured there. Each post was labelled by the rules in LABELING.md before any model saw it. ai_blocks is the set of AI building blocks (RAG, MCP, AI Agents, Evals) that the rules put in any stack list of the post.",
+  "cases": [
+    { "id": 46859169, "ai_tool_use": "required", "ai_blocks": [], "evidence": "We are AI-native and expect you to use tools like Cursor and Claude to ship significantly faster. (The company sells AI agents; the role is infrastructure, so no building block.)" },
+    { "id": 49523703, "ai_tool_use": "required", "ai_blocks": [], "evidence": "Stack: ... + Strong agentic coding skills (Claude Code / Codex). (Coding with an agent is tool use, not the AI Agents building block.)" },
+    { "id": 48752254, "ai_tool_use": "required", "ai_blocks": [], "evidence": "What we're looking for: ... Genuine enthusiasm for AI-assisted development (we're an AI-native team)" },
+    { "id": 50740032, "ai_tool_use": "required", "ai_blocks": [], "evidence": "We're looking for ... Fluency with AI coding agents and best practices" },
+    { "id": 45813309, "ai_tool_use": "required", "ai_blocks": [], "evidence": "Looking for: AI-native developers (Cursor user?)" },
+    { "id": 48070967, "ai_tool_use": "required", "ai_blocks": [], "evidence": "Required: top 1% with Lovable, Replit, or Cursor." },
+    { "id": 47981963, "ai_tool_use": "required", "ai_blocks": [], "evidence": "You: HR/PeopleOps experience, using AI tools like Claude Cowork daily (not an engineering role)" },
+    { "id": 49523830, "ai_tool_use": "required", "ai_blocks": [], "evidence": "Can review and challenge AI-generated code and architectural decisions. Not threatened by AI tooling, not blindly trusting it (hard: no tool is named)" },
+    { "id": 45142269, "ai_tool_use": "required", "ai_blocks": ["AI Agents", "Evals"], "evidence": "Do you run multiple Claude Code sessions simultaneously ...? (hard: asked as a question). Duties: Agentic workflows; Eval & policy systems." },
+    { "id": 48364817, "ai_tool_use": "required", "ai_blocks": [], "evidence": "We're looking for a hands on keyboard Staff Founding Engineer who's been unshackled by modern coding agents." },
+    { "id": 43961900, "ai_tool_use": "required", "ai_blocks": [], "evidence": "Last line of the candidate list: Experience with AI tools for software engineering and product automation." },
+    { "id": 46869945, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "We actively use AI coding tools like Claude Code and Cursor." },
+    { "id": 48749072, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "We use an AI-augmented dev style — familiarity with Claude Code or Cursor is welcome but not mandatory." },
+    { "id": 47220401, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "We use Claude Code, Cursor, and similar tools daily." },
+    { "id": 44761994, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "Why join: Access to the latest AI coding & productivity tools. (The company sells an AI agent builder: no building block.)" },
+    { "id": 47975788, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "We make heavy use of Claude for Excel and Claude Code to create tools ... (a finance role)" },
+    { "id": 49167059, "ai_tool_use": "mentioned", "ai_blocks": [], "evidence": "There's also room to experiment thoughtfully with AI-assisted research workflows." },
+    { "id": 45439321, "ai_tool_use": "not_stated", "ai_blocks": ["AI Agents", "RAG"], "evidence": "We're building Cursor for doctors (a product). Our stack: ... custom AI agents, RAG, tools, and agentic workflows." },
+    { "id": 47219753, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "We're building Cursor for sales (a product)." },
+    { "id": 46122570, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "The company sells an environment for AI coding agents; nothing about how its own team works." },
+    { "id": 44159807, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "Imbue is building a coding agent environment (a product)." },
+    { "id": 44460441, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "The team builds Microsoft Copilot (a product)." },
+    { "id": 46862811, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "an AI-first procurement platform (a product)." },
+    { "id": 47603277, "ai_tool_use": "not_stated", "ai_blocks": ["AI Agents"], "evidence": "\"A software engineer today has Claude Code and Cursor\" is about engineers in general. Stack: ... multi-agent orchestration." },
+    { "id": 44438625, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "The take-home task is to build something that runs a coding agent: a product, not how the team works." },
+    { "id": 45806183, "ai_tool_use": "not_stated", "ai_blocks": [], "evidence": "the AI-native insurance brokerage; Our AI agent ... (a product)." }
+  ]
+}

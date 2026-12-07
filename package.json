@@ -1,0 +1,53 @@
+{
+  "name": "state-of-hn-hiring",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "next typegen && tsc --noEmit",
+    "db:migrate": "tsx --env-file-if-exists=.env.local scripts/migrate.ts",
+    "ingest": "tsx --env-file-if-exists=.env.local scripts/ingest.ts",
+    "backfill": "tsx --env-file-if-exists=.env.local scripts/backfill.ts",
+    "fx:fetch": "tsx scripts/fx-rates.ts",
+    "normalize": "tsx --env-file-if-exists=.env.local scripts/normalize.ts",
+    "threads:fetch": "tsx --env-file-if-exists=.env.local scripts/threads.ts",
+    "metrics": "tsx --env-file-if-exists=.env.local scripts/metrics.ts",
+    "eval:check": "tsx scripts/eval-check.ts",
+    "eval:posts": "tsx --env-file-if-exists=.env.local scripts/eval-posts.ts",
+    "eval:run": "tsx --env-file-if-exists=.env.local scripts/eval-run.ts",
+    "eval:leaks": "tsx --env-file-if-exists=.env.local scripts/eval-leaks.ts",
+    "eval:score": "tsx scripts/eval-score.ts",
+    "eval:compare": "tsx scripts/eval-compare.ts",
+    "eval:field": "tsx scripts/eval-field.ts",
+    "eval:split": "tsx scripts/eval-split.ts",
+    "font": "sh scripts/subset-font.sh",
+    "test": "tsx --test \"src/**/*.test.ts\" \"scripts/**/*.test.ts\""
+  },
+  "dependencies": {
+    "modern-screenshot": "4.7.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^1.17.0",
+    "@neondatabase/serverless": "^1.2.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "allo-font": "1.2.3",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "packageManager": "pnpm@10.20.0"
+}

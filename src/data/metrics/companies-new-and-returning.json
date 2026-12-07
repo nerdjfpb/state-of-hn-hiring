@@ -1,0 +1,42 @@
+{
+  "id": "companies-new-and-returning",
+  "title": "New and returning companies per month",
+  "section": "Market overview",
+  "about": "Of the companies posting in a month, how many appear in the data for the first time and how many posted in an earlier month. The data starts in January 2025, so the first months count almost every company as new; read this chart from 2026 on.",
+  "filters": [],
+  "time": "month",
+  "columns": [
+    "month",
+    "companies",
+    "new_companies",
+    "returning_companies",
+    "also_posted_the_month_before"
+  ],
+  "rows": [
+    ["2025-01",267,267,0,0],
+    ["2025-02",381,267,114,114],
+    ["2025-03",340,182,158,139],
+    ["2025-04",290,126,164,121],
+    ["2025-05",285,124,161,103],
+    ["2025-06",343,139,204,119],
+    ["2025-07",316,129,187,122],
+    ["2025-08",289,107,182,123],
+    ["2025-09",288,109,179,111],
+    ["2025-10",329,133,196,116],
+    ["2025-11",378,171,207,127],
+    ["2025-12",359,126,233,147],
+    ["2026-01",240,89,151,101],
+    ["2026-02",381,164,217,110],
+    ["2026-03",296,104,192,123],
+    ["2026-04",307,114,193,111],
+    ["2026-05",293,98,195,111],
+    ["2026-06",288,101,187,114],
+    ["2026-07",236,76,160,98],
+    ["2026-08",202,70,132,78],
+    ["2026-09",232,72,160,79],
+    ["2026-10",233,92,141,83],
+    ["2026-11",211,88,123,69],
+    ["2026-12",167,78,89,51]
+  ],
+  "sql": "with company_months as (\n  select distinct company_key, month from role_facts where company_key is not null\n),\nfirst_seen as (\n  select company_key, min(month) as first_month from company_months group by company_key\n)\nselect to_char(c.month, 'YYYY-MM')                      as month,\n       count(*)                                         as companies,\n       count(*) filter (where f.first_month = c.month)  as new_companies,\n       count(*) filter (where f.first_month < c.month)  as returning_companies,\n       count(l.company_key)                             as also_posted_the_month_before\nfrom company_months c\njoin first_seen f on f.company_key = c.company_key\nleft join company_months l on l.company_key = c.company_key and l.month = (c.month - interval '1 month')::date\ngroup by c.month\norder by 1;"
+}

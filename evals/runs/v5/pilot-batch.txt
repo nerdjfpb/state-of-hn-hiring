@@ -1,0 +1,9 @@
+Sent 2026-12-05 15:17 UTC; ended after 2 min.
+
+Answers        199 sent: 199 valid, 0 rejected by the schema, 0 failed
+Cache          read by 198 of 199 requests (99%); written by 1
+Tokens a post  input 398, cache read 7,012, cache written 35, output 617 (thinking 3)
+Cost           $1.55 for 199 posts: $0.0078 a post
+Not cached     the same tokens would have cost $4.19: $0.0211 a post
+
+At this batch's cost a post: all 7,323 posts $57.19; the 7,123 still to do $55.63.

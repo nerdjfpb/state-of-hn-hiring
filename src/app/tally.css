@@ -1,0 +1,794 @@
+/*
+ * Tally: the design system of the site.
+ *
+ * The site compares two years of job posts, so the system is built on one rule:
+ *
+ *   this year is solid, last year is hatched.
+ *
+ * The hatch is a row of tally marks, the oldest way to count. It is the same
+ * in every chart, legend and tooltip, so a reader learns it once.
+ *
+ * Three surfaces, by importance:
+ *   paper   the page. #f6f6ef is the page colour of Hacker News itself.
+ *   sheet   a white card that lies flat on the paper. No shadow: only things
+ *           that float (a menu, the hover readout) cast one.
+ *   night   the one inverse card of a page, and the navigation pill.
+ * A "well" is a hole in a sheet where the paper shows through (bg-well).
+ *
+ * Orange has two jobs and no others: "this year", and "you switched this on".
+ *
+ * A page opts in with class="tally" on its frame (components/tally/frame.tsx).
+ * Every page of the site is drawn in that frame.
+ *
+ * The five chart colours were checked with the dataviz palette validator on
+ * both sheets (lightness, chroma, colour-blind separation, contrast). Orange
+ * is under 3:1 against white, which is allowed because last year's marks
+ * differ by texture as well as colour, and the numbers are printed on the chart.
+ */
+@theme inline {
+  --color-paper: var(--paper);
+  --color-sheet: var(--sheet);
+  --color-night: var(--night);
+  --color-well: var(--well);
+  --color-on-night: var(--on-night);
+  --color-on-night-2: var(--on-night-2);
+  --color-line: var(--line);
+  --color-ink-3: var(--ink-3);
+  --color-accent-soft: var(--accent-soft);
+  --color-good-soft: var(--good-soft);
+  --color-bad-soft: var(--bad-soft);
+  --font-display: var(--font-allo), var(--font-geist-sans), system-ui, sans-serif;
+  /* Headlines, titles and figures are the text face made heavier. Allo tightens its own letters at large sizes, so little is added here. */
+  --font-weight-head: 560;
+  --tracking-head: -0.015em;
+  --tracking-title: -0.005em;
+
+  /* Corners get smaller as things nest: sheet, then well, then the end of a bar. */
+  --radius-sheet: 28px;
+  --radius-well: 18px;
+  --radius-mark: 5px;
+
+  --shadow-float: 0 18px 44px -14px rgba(0, 0, 0, 0.32), 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* One typeface, Allo, for headlines, figures and text. The frame of a page sets --font-allo (components/tally/font.ts). */
+.tally {
+  font-family: var(--font-allo), var(--font-geist-sans), system-ui, sans-serif;
+  color-scheme: light;
+  --paper: #f6f6ef;
+  --sheet: #ffffff;
+  --well: var(--paper);
+  --night: #000000;
+  --on-night: #ffffff;
+  --on-night-2: #a8a8a0;
+
+  --ink: #000000;
+  --ink-2: #5a5a52; /* small print: 7:1 on a sheet */
+  --ink-3: #828282; /* the grey of Hacker News: marks and large text only, it is under 4.5:1 */
+  --line: #e4e4da; /* the edge of a sheet */
+
+  --accent: #ff6600;
+  --accent-ink: #ad4500; /* the accent as text */
+  --accent-display: #eb5600; /* the accent as headline-size text: a shade deeper than the marks, for 3.3:1 on the paper */
+  --accent-soft: #ffe8d6;
+
+  --good-ink: #0b6b3a;
+  --good-soft: #dff3e6;
+  --bad-ink: #a8261a;
+  --bad-soft: #fde4df;
+
+  /* Last year's marks: the strokes of the hatch and the thin edge around it. Kept light, so this year's orange is what the eye meets first. */
+  --hatch: rgba(0, 0, 0, 0.3);
+  --hatch-edge: rgba(0, 0, 0, 0.2);
+
+  --series-1: #ff6600;
+  --series-2: #2a62a3;
+  --series-3: #0f8a77;
+  --series-4: #b8860b;
+  --series-5: #8e4585;
+
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@media (prefers-color-scheme: dark) {
+  .tally {
+    color-scheme: dark;
+    --paper: #0d0d0b;
+    --sheet: #191917;
+    --night: #f6f6ef;
+    --on-night: #000000;
+    --on-night-2: #5a5a52;
+
+    --ink: #f2f2ea;
+    --ink-2: #a9a9a0;
+    --ink-3: #7c7c75;
+    --line: #2b2b27;
+
+    --accent: #f96300;
+    --accent-ink: #ff8a3d;
+    --accent-display: #ff6a0a; /* 6.7:1 on the dark paper */
+    --accent-soft: #3a1f0c;
+
+    --good-ink: #6fd3a0;
+    --good-soft: #0f2e1f;
+    --bad-ink: #ff9486;
+    --bad-soft: #3a1512;
+
+    --hatch: rgba(255, 255, 255, 0.36);
+    --hatch-edge: rgba(255, 255, 255, 0.24);
+
+    --series-1: #f96300;
+    --series-2: #6a93e6;
+    --series-3: #1fa98a;
+    --series-4: #c28f25;
+    --series-5: #c06ab6;
+  }
+}
+
+/*
+ * Inside the inverse card and the hover readout the same components are used
+ * unchanged: the names they read (ink, line, hatch) point at the inverse values.
+ */
+.tally .night,
+.tally .chart-tip {
+  --ink: var(--on-night);
+  --ink-2: var(--on-night-2);
+  --line: color-mix(in srgb, var(--on-night) 18%, transparent);
+  --well: color-mix(in srgb, var(--on-night) 11%, transparent);
+  --hatch: color-mix(in srgb, var(--on-night) 40%, transparent);
+  --hatch-edge: color-mix(in srgb, var(--on-night) 26%, transparent);
+  --sheet: var(--night);
+  background: var(--night);
+  color: var(--on-night);
+}
+
+/* Last year: diagonal strokes inside a thin edge. Use on any block-shaped mark. */
+.tally .hatch {
+  background-image: repeating-linear-gradient(135deg, var(--hatch) 0, var(--hatch) 1.1px, transparent 1.7px, transparent 5px);
+  box-shadow: inset 0 0 0 1px var(--hatch-edge);
+}
+
+/* The same strokes with no edge, for a shape that is not a box (the area under a line). */
+.tally .hatch.bare {
+  box-shadow: none;
+}
+
+/* Numbers keep one width per digit so columns line up, in the text face (the older look uses a monospace face). */
+.tally .num {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+/* A big figure: the weight and spacing of a headline, with digits of one width. */
+.tally .figure {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-head);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: var(--tracking-head);
+  line-height: 0.95;
+}
+
+.tally .chart-tip {
+  border: 0;
+  border-radius: 14px;
+  box-shadow: var(--shadow-float);
+}
+
+.tally :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* A mark that the pointer or the arrow keys are on. */
+.tally [data-tip][data-active] {
+  filter: brightness(0.92);
+}
+
+/*
+ * The key figure of a headline ("Hiring fell 20% in 2026"): the same letters
+ * as the rest, in orange. Orange, because the figure is this year's. One per
+ * page, so it is the first thing the eye meets. Nothing is drawn behind it:
+ * a block under the figure was tried and read as a button.
+ * It never breaks across two lines.
+ */
+.tally .key {
+  background: none;
+  color: var(--accent-display);
+  white-space: nowrap;
+}
+
+/*
+ * Motion.
+ *
+ * The rules come from Emil Kowalski's animation skills:
+ *   - only transform, opacity and clip-path change, so nothing moves the layout;
+ *   - things enter on a strong ease-out, and nothing uses ease-in;
+ *   - a control answers in 200ms or less; only the first view of a page or a
+ *     chart takes longer, because it is seen once and it explains something;
+ *   - one entrance per container: a card stands still and its chart draws;
+ *   - a group starts at shrinking gaps (--d, set by components/tally/motion.ts);
+ *   - with "reduce motion" on, the movement goes and a short fade stays.
+ */
+.tally {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+/* A press: the control shrinks a little under the finger, so the page is seen to have heard. */
+.tally .press {
+  transition: transform 160ms var(--ease-out);
+}
+.tally .press:active {
+  transform: scale(0.97);
+}
+
+/* The top of a page: the headline rises in first, the line under it a beat later. */
+.tally .enter {
+  animation: enter 600ms var(--ease-out) backwards;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    transform: translateY(var(--rise, 10px));
+  }
+}
+
+/*
+ * A chart draws itself: last year fades in, then this year grows from the
+ * line it stands on. Bars grow by clip-path, so their size on the page never
+ * changes and nothing is laid out again.
+ */
+.tally .draw-up,
+.tally .draw-down,
+.tally .draw-right,
+.tally .draw-fade {
+  animation-duration: 650ms;
+  animation-timing-function: var(--ease-out);
+  animation-fill-mode: backwards;
+  animation-delay: var(--d, 0ms);
+}
+.tally .draw-up {
+  animation-name: draw-up;
+}
+.tally .draw-down {
+  animation-name: draw-down;
+}
+.tally .draw-right {
+  animation-name: draw-right;
+}
+.tally .draw-fade {
+  animation-name: draw-fade;
+  animation-duration: 400ms;
+}
+/* A line is longer than a bar, so it takes longer to draw. */
+.tally .draw-line {
+  animation-duration: 900ms;
+}
+@keyframes draw-up {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes draw-down {
+  from {
+    clip-path: inset(0 0 100% 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes draw-right {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes draw-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* A card below the fold waits, not yet drawn, until it is scrolled to (components/tally/motion-layer.tsx). */
+.tally [data-await] .draw-up {
+  animation: none;
+  clip-path: inset(100% 0 0 0);
+}
+.tally [data-await] .draw-down {
+  animation: none;
+  clip-path: inset(0 0 100% 0);
+}
+.tally [data-await] .draw-right {
+  animation: none;
+  clip-path: inset(0 100% 0 0);
+}
+.tally [data-await] .draw-fade {
+  animation: none;
+  opacity: 0;
+}
+
+/*
+ * A page that redraws its charts on a press (the skill gap) marks them as
+ * settled after the first view. From then on a chart changes at once: it has
+ * been seen, and a control answers in 200ms or less.
+ */
+.tally [data-settled] .draw-up,
+.tally [data-settled] .draw-down,
+.tally [data-settled] .draw-right,
+.tally [data-settled] .draw-fade {
+  animation: none;
+}
+
+/*
+ * A figure that a press changes (the score of a stack). The new number settles
+ * in 180ms out of a short blur, so the eye is told that it changed; a plain
+ * swap of two numbers of the same shape is easy to miss.
+ */
+.tally .tick {
+  display: inline-block;
+  animation: tick 180ms var(--ease-out) backwards;
+}
+@keyframes tick {
+  from {
+    opacity: 0.35;
+    transform: translateY(0.1em);
+    filter: blur(3px);
+  }
+}
+
+/* A bar that a press changes (the match on the skill gap page). A transition, so a press mid-way carries on from where the bar is. */
+.tally .meter-fill {
+  transition: clip-path 260ms var(--ease-out);
+}
+
+/* A filter menu grows out of the corner of the button that opened it. It closes at once. */
+.tally .menu {
+  transition:
+    opacity 180ms var(--ease-out),
+    transform 180ms var(--ease-out);
+}
+@starting-style {
+  .tally details[open] > .menu {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+
+/*
+ * The list of a select (select.tsx) grows out of the button that opened it,
+ * like a filter menu, and closes at once. Opened from the keyboard it is there
+ * at once: a key press should never wait for a picture.
+ */
+.tally .select-list {
+  transition:
+    opacity 180ms var(--ease-out),
+    transform 180ms var(--ease-out);
+}
+@starting-style {
+  .tally .select-list {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+}
+.tally .select-list[data-instant] {
+  transition: none;
+}
+
+/*
+ * The hover readout fades in the first time. Moving on to the next mark, it is
+ * there at once (data-instant, set by charts/hover.tsx). Its place is set with
+ * `transform`, so the small growth uses `scale`, which is a separate property.
+ */
+.tally .chart-tip {
+  transition:
+    opacity 125ms var(--ease-out),
+    scale 125ms var(--ease-out);
+}
+.tally .chart-tip[data-instant] {
+  transition-duration: 0ms;
+}
+@starting-style {
+  .tally .chart-tip {
+    opacity: 0;
+    scale: 0.97;
+  }
+}
+
+/*
+ * The share preview: a window over the page. It fades in and grows a little
+ * from its middle (a window belongs to no button, so it has no corner to grow
+ * from). It leaves faster than it came. `display` and `overlay` wait for the
+ * fade, or the window would be gone before it could be seen leaving.
+ */
+.tally .share-dialog {
+  opacity: 0;
+  scale: 0.96;
+  transition:
+    opacity 150ms var(--ease-out),
+    scale 150ms var(--ease-out),
+    overlay 150ms allow-discrete,
+    display 150ms allow-discrete;
+}
+.tally .share-dialog[open] {
+  opacity: 1;
+  scale: 1;
+  transition-duration: 220ms;
+}
+.tally .share-dialog::backdrop {
+  background: rgb(0 0 0 / 0);
+  transition:
+    background-color 150ms linear,
+    overlay 150ms allow-discrete,
+    display 150ms allow-discrete;
+}
+.tally .share-dialog[open]::backdrop {
+  background: rgb(0 0 0 / 0.5);
+  transition-duration: 220ms;
+}
+/* The picture fades in over the words "Making the picture". */
+.tally .share-shot {
+  transition: opacity 200ms var(--ease-out);
+}
+@starting-style {
+  .tally .share-dialog[open] {
+    opacity: 0;
+    scale: 0.96;
+  }
+  .tally .share-dialog[open]::backdrop {
+    background: rgb(0 0 0 / 0);
+  }
+  .tally .share-shot {
+    opacity: 0;
+  }
+}
+/* The page behind the open preview does not scroll. The room of the scrollbar is kept, so nothing shifts sideways when it goes. */
+html:has(.tally) {
+  scrollbar-gutter: stable;
+}
+html:has(.share-dialog[open]) {
+  overflow: hidden;
+}
+
+/*
+ * The isometric picture on "How it was built" (components/sections/built-scene.tsx).
+ *
+ * Its blocks have three tones, one a face, as if lit from the top left. Orange
+ * keeps its meaning: it is the post being followed, and the part of the
+ * picture that is working now. The motion explains something and is seen
+ * once, so a move between two blocks may take close to a second.
+ */
+.tally .iso {
+  --face-top: #ffffff;
+  --face-left: #f0f0e8;
+  --face-right: #e2e2d8;
+  --face-edge: #bdbdb1;
+  --post-top: var(--accent);
+  --post-left: color-mix(in srgb, var(--accent) 80%, #000);
+  --post-right: color-mix(in srgb, var(--accent) 62%, #000);
+  --disc-side: var(--night);
+  --disc-top: color-mix(in srgb, var(--on-night) 17%, var(--night));
+  --disc-edge: color-mix(in srgb, var(--on-night) 36%, var(--night));
+  /* The camera: the point it looks at, in the picture's own pixels, and how close it stands. On a wide screen it stands still and shows everything. */
+  --fx: 470px;
+  --fy: 225px;
+  --k: 1;
+}
+@media (prefers-color-scheme: dark) {
+  .tally .iso {
+    --face-top: #3a3a35;
+    --face-left: #2b2b27;
+    --face-right: #20201d;
+    --face-edge: #5d5d55;
+  }
+}
+/* On a narrow screen the whole picture would be too small to read. The camera moves in and follows the step (--sx and --sy, set by the component). */
+@media (max-width: 767px) {
+  .tally .iso {
+    --fx: var(--sx);
+    --fy: var(--sy);
+    --k: 1.3;
+  }
+}
+@media (max-width: 639px) {
+  .tally .iso {
+    --k: 1.25;
+  }
+}
+.tally .iso-cam {
+  transform: translate(calc(470px - var(--fx) * var(--k)), calc(225px - var(--fy) * var(--k))) scale(var(--k));
+  transition: transform 700ms var(--ease-in-out);
+}
+
+.tally .iso-top,
+.tally .iso-left,
+.tally .iso-right {
+  stroke: var(--face-edge);
+  stroke-width: 1;
+  stroke-linejoin: round;
+  transition:
+    fill 200ms ease,
+    stroke 200ms ease;
+}
+.tally .iso-top {
+  fill: var(--face-top);
+}
+.tally .iso-left {
+  fill: var(--face-left);
+}
+.tally .iso-right {
+  fill: var(--face-right);
+}
+/* The post being followed, and anything made from it. */
+.tally .iso-post .iso-top {
+  fill: var(--post-top);
+  stroke: var(--post-right);
+}
+.tally .iso-post .iso-left {
+  fill: var(--post-left);
+  stroke: var(--post-right);
+}
+.tally .iso-post .iso-right {
+  fill: var(--post-right);
+  stroke: var(--post-right);
+}
+/* The database: three dark discs. */
+.tally .iso-disc-side {
+  fill: var(--disc-side);
+}
+.tally .iso-disc-top {
+  fill: var(--disc-top);
+  stroke: var(--disc-edge);
+  stroke-width: 1;
+  transition: stroke 200ms ease;
+}
+/* The ground: a pad under each block and a road between two. */
+.tally .iso-pad {
+  fill: var(--paper);
+  stroke: var(--paper);
+  stroke-width: 12;
+  stroke-linejoin: round;
+}
+.tally .iso-road {
+  stroke: var(--paper);
+  stroke-width: 18;
+  stroke-linecap: round;
+}
+.tally .iso-dash {
+  stroke: var(--ink-3);
+  stroke-opacity: 0.6;
+  stroke-width: 1.6;
+  stroke-dasharray: 1 7;
+  stroke-linecap: round;
+  transition: stroke 200ms ease;
+}
+.tally .iso-dash[data-on] {
+  stroke: var(--accent);
+  stroke-opacity: 1;
+  stroke-width: 2.2;
+}
+/* The sign over a block: a flat plate with a plain icon, on a thin stem. */
+.tally .iso-plate {
+  fill: var(--face-top);
+  stroke: var(--face-edge);
+  stroke-width: 1;
+  transition: stroke 200ms ease;
+}
+.tally .iso-stem {
+  stroke: var(--face-edge);
+  stroke-width: 1.4;
+}
+.tally .iso-icon {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+/* A block that is working in this step: an orange edge on its sign and its top. */
+.tally .iso-station[data-on] .iso-plate {
+  stroke: var(--accent);
+  stroke-width: 2.2;
+}
+.tally .iso-station[data-on] .iso-lit {
+  stroke: var(--accent);
+  stroke-width: 1.8;
+}
+.tally .iso-name {
+  fill: var(--ink);
+  font-size: 14px;
+  font-weight: 560;
+  letter-spacing: -0.005em;
+}
+.tally .iso-sub {
+  fill: var(--ink-2);
+  font-size: 11.5px;
+}
+/* Between 768 and 1,023 pixels the whole picture shows, but smaller than drawn. The names are set larger there, so they come out at a size that reads. */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .tally .iso-name {
+    font-size: 17px;
+  }
+  .tally .iso-sub {
+    font-size: 14px;
+  }
+}
+
+/* A thing that travels along a road: it appears, moves from (--x0, --y0) to (--x1, --y1), and is taken in. */
+.tally .iso-go {
+  opacity: 0;
+  animation: iso-go var(--t, 900ms) var(--ease-in-out) var(--d, 0ms) both;
+}
+@keyframes iso-go {
+  0% {
+    opacity: 0;
+    transform: translate(var(--x0), var(--y0));
+  }
+  14% {
+    opacity: 1;
+  }
+  86% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--x1), var(--y1));
+  }
+}
+/* The reader goes down the lines of the post. Its speed is even, like a scanner's. */
+.tally .iso-scan {
+  opacity: 0;
+  animation: iso-scan 1150ms linear var(--d, 0ms) 2 both;
+}
+@keyframes iso-scan {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  12%,
+  88% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(var(--h, 24px));
+  }
+}
+/* A bar of the small chart grows from the line it stands on. */
+.tally .iso-rise {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: iso-rise 650ms var(--ease-out) var(--d, 0ms) backwards;
+}
+@keyframes iso-rise {
+  from {
+    opacity: 0;
+    transform: scaleY(0.04);
+  }
+}
+/* A new file lands on the pile. */
+.tally .iso-drop {
+  animation: iso-drop 520ms var(--ease-out) var(--d, 0ms) backwards;
+}
+@keyframes iso-drop {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+}
+/* Under the picture: a line of the close-up arrives. */
+.tally .iso-row {
+  animation: iso-row 450ms var(--ease-out) var(--d, 0ms) backwards;
+}
+@keyframes iso-row {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+/* The words of the post a field was read from. They light up one after another while the reader works. */
+.tally .iso-mark {
+  margin: 0 -2px;
+  padding: 1px 2px;
+  border-radius: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+.tally [data-read] .iso-mark {
+  background-color: var(--accent-soft);
+  color: var(--ink);
+}
+.tally [data-read="now"] .iso-mark {
+  animation: iso-mark 400ms ease var(--d, 0ms) backwards;
+}
+@keyframes iso-mark {
+  from {
+    background-color: transparent;
+    color: inherit;
+  }
+}
+/* How much of the step is played: a line under its button fills at an even speed. */
+.tally .iso-progress {
+  transform-origin: 0 50%;
+  animation: iso-progress var(--t, 3000ms) linear both;
+}
+@keyframes iso-progress {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* The isometric picture stands still: nothing travels, the camera cuts, and the post of the step waits in the middle of its road (--xr, --yr). */
+  .tally .iso-go {
+    animation: none;
+  }
+  .tally .iso-go[data-main] {
+    opacity: 1;
+    transform: translate(var(--xr), var(--yr));
+  }
+  .tally .iso-scan,
+  .tally .iso-progress {
+    animation: none;
+  }
+  .tally .iso-rise,
+  .tally .iso-drop,
+  .tally .iso-row {
+    animation-name: draw-fade;
+    animation-duration: 300ms;
+    animation-delay: 0ms;
+  }
+  .tally .iso-cam {
+    transition: none;
+  }
+  .tally [data-read="now"] .iso-mark {
+    animation: none;
+  }
+  .tally .enter,
+  .tally .draw-up,
+  .tally .draw-down,
+  .tally .draw-right {
+    animation-name: draw-fade;
+    animation-duration: 300ms;
+    animation-delay: 0ms;
+  }
+  .tally .press:active {
+    transform: none;
+  }
+  .tally .tick {
+    animation-name: draw-fade;
+  }
+  .tally .meter-fill {
+    transition: none;
+  }
+  .tally .menu,
+  .tally .select-list,
+  .tally .chart-tip {
+    transition-property: opacity;
+  }
+  .tally .share-dialog,
+  .tally .share-dialog[open] {
+    scale: 1;
+  }
+  @starting-style {
+    .tally details[open] > .menu,
+    .tally .select-list {
+      transform: none;
+    }
+    .tally .chart-tip {
+      scale: 1;
+    }
+    .tally .share-dialog[open] {
+      scale: 1;
+    }
+  }
+}

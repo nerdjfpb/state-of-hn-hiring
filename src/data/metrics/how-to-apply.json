@@ -1,0 +1,36 @@
+{
+  "id": "how-to-apply",
+  "title": "How a job post asks you to apply",
+  "section": "Fun facts",
+  "about": "Job posts by the way to apply they give: an email address (direct_email), a link to a form or a careers page (application_link), both, or neither (not_stated). The model reads this from each post.",
+  "filters": [],
+  "time": "period",
+  "columns": [
+    "period",
+    "contact_type",
+    "job_posts"
+  ],
+  "rows": [
+    ["2025","application_link",2211],
+    ["2025","both",764],
+    ["2025","direct_email",880],
+    ["2025","not_stated",102],
+    ["2026","application_link",1939],
+    ["2026","both",502],
+    ["2026","direct_email",661],
+    ["2026","not_stated",88],
+    ["all","application_link",4150],
+    ["all","both",1266],
+    ["all","direct_email",1541],
+    ["all","not_stated",190],
+    ["last_12","application_link",1939],
+    ["last_12","both",502],
+    ["last_12","direct_email",661],
+    ["last_12","not_stated",88],
+    ["last_6","application_link",856],
+    ["last_6","both",170],
+    ["last_6","direct_email",268],
+    ["last_6","not_stated",32]
+  ],
+  "sql": "select t.period,\n       p.contact_type,\n       count(*) as job_posts\nfrom metric_periods t\njoin posts p on p.thread_month between t.first_month and t.last_month\nwhere p.is_job_post\ngroup by t.period, p.contact_type\norder by 1, 2;"
+}
