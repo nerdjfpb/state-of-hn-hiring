@@ -115,8 +115,9 @@ export function previewPath(id: string): string {
  *
  * `url` is the address the card stands for: the path of the page itself
  * ("./"), on the live site. An app that counts shares then counts a link with
- * extra words after a "?" for the same page.
+ * extra words after a "?" for the same page. The chart pages pass their own
+ * `path`: see app/[section]/[[...filters]]/page.tsx for why.
  */
-export function previewMeta(id: string): Pick<Metadata, "openGraph"> {
-  return { openGraph: { type: "website", url: "./", siteName: SITE.name, images: [{ url: previewPath(id), ...CARD_SIZE, alt: previewAlt(id), type: "image/png" }] } };
+export function previewMeta(id: string, path = "./"): Pick<Metadata, "openGraph"> {
+  return { openGraph: { type: "website", url: path, siteName: SITE.name, images: [{ url: previewPath(id), ...CARD_SIZE, alt: previewAlt(id), type: "image/png" }] } };
 }

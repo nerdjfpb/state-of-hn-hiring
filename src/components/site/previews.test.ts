@@ -61,7 +61,8 @@ test("every page of the site names one card, and the card exists", () => {
   const used = new Set<string>();
   for (const page of pages) {
     const source = readFileSync(join(APP, page), "utf8");
-    const named = [...source.matchAll(/previewMeta\(([^)]+)\)/g)].map((match) => match[1]);
+    // The card is the first thing in the brackets. A chart page names its address after it: previewMeta(section.id, address).
+    const named = [...source.matchAll(/previewMeta\(([^)]+)\)/g)].map((match) => match[1].split(",")[0].trim());
     assert.equal(named.length, 1, `${page} names one card`);
     // A name is typed ("pay") or comes from the list of tabs (OVERVIEW.id, section.id).
     const typed = named[0].match(/^"([^"]+)"$/);

@@ -19,7 +19,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { ChartPage } from "@/components/site/chart-page";
 import { previewMeta } from "@/components/site/previews";
-import { describeFilters, findSection, isDefault, OVERVIEW, parseFilterSegments, SECTIONS } from "@/lib/dashboard/filters";
+import { describeFilters, findSection, isDefault, OVERVIEW, parseFilterSegments, sectionHref, SECTIONS } from "@/lib/dashboard/filters";
 import { metricIndex } from "@/lib/metrics/files";
 
 export const ensureStatic = "navigation";
@@ -45,11 +45,20 @@ export async function generateMetadata({ params }: PageProps<"/[section]/[[...fi
   const page = read(await params);
   if (!page) return {};
   const { section, filters } = page;
+  /*
+   * The address of the page, written out from its filters. The layout leaves
+   * it to Next.js ("./", the path of the page being drawn), and that is right
+   * for every other page. Here it was wrong on Vercel (found on the live site,
+   * 2026-12-08): a page with two filters, built on its first visit, got
+   * /tech/backend%2Fremote-worldwide, with "%2F" where the "/" is.
+   */
+  const address = sectionHref(section.id, filters);
   return {
     title: isDefault(filters) ? section.title : `${section.title}: ${describeFilters(filters)}`,
     description: section.blurb,
+    alternates: { canonical: address },
     // With filters on, the link preview picture is still the one of the tab.
-    ...previewMeta(section.id),
+    ...previewMeta(section.id, address),
   };
 }
 
