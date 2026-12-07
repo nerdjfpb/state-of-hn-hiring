@@ -445,20 +445,30 @@ export function starterOf(all: SkillRole[], year: string, family: string, homes:
     .slice(0, size);
 }
 
+/** A name with no dot, dash or space in it: "Next.js" and "next js" are both "nextjs". Other signs stay, so "C++" is not "C". */
+const joined = (text: string): string => text.toLowerCase().replace(/[\s._/-]/g, "");
+
 /**
  * The names a search box offers for what was typed: the names that start with
  * the text first, then the names that hold it, each group in the order given
  * (the most named first). Capital letters do not matter. Names already taken
  * are left out.
+ *
+ * A name is also found without its dots, dashes and spaces: "nextjs" finds
+ * "Next.js", "react-native" finds "React Native". That is how people type a
+ * name, on a phone most of all. The text as typed is tried first, so ".net"
+ * still starts ".NET".
  */
 export function suggest(names: string[], text: string, taken: ReadonlySet<string>, limit = 8): string[] {
   const wanted = text.trim().toLowerCase();
   if (!wanted) return [];
+  const loose = joined(wanted);
   const starts: string[] = [];
   const holds: string[] = [];
   for (const name of names) {
     if (taken.has(name)) continue;
-    const at = name.toLowerCase().indexOf(wanted);
+    const typed = name.toLowerCase().indexOf(wanted);
+    const at = typed < 0 && loose ? joined(name).indexOf(loose) : typed;
     if (at === 0) starts.push(name);
     else if (at > 0 && holds.length < limit) holds.push(name);
     if (starts.length === limit) break;

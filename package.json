@@ -28,6 +28,8 @@
     "test": "tsx --test \"src/**/*.test.ts\" \"scripts/**/*.test.ts\""
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.1.1",
     "modern-screenshot": "4.7.0",
     "next": "16.5.0",
     "react": "19.3.1",

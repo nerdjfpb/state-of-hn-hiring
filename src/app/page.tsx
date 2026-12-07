@@ -5,6 +5,7 @@
 import type { Metadata } from "next";
 import { ChartPage } from "@/components/site/chart-page";
 import { previewMeta } from "@/components/site/previews";
+import { SearchData } from "@/components/site/search-data";
 import { DEFAULT_FILTERS, OVERVIEW } from "@/lib/dashboard/filters";
 
 export const ensureStatic = "navigation";
@@ -13,5 +14,11 @@ export const ensureStatic = "navigation";
 export const metadata: Metadata = previewMeta(OVERVIEW.id);
 
 export default function HomePage() {
-  return <ChartPage section={OVERVIEW} filters={DEFAULT_FILTERS} />;
+  return (
+    <>
+      {/* For search engines: what the site is (components/site/search-data.tsx). It draws nothing. */}
+      <SearchData />
+      <ChartPage section={OVERVIEW} filters={DEFAULT_FILTERS} />
+    </>
+  );
 }

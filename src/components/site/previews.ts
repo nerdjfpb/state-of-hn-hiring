@@ -112,7 +112,11 @@ export function previewPath(id: string): string {
  *
  * `id` is a key of PREVIEWS. Next.js adds the title and the description of
  * the page to the card by itself, and the same picture for X.
+ *
+ * `url` is the address the card stands for: the path of the page itself
+ * ("./"), on the live site. An app that counts shares then counts a link with
+ * extra words after a "?" for the same page.
  */
 export function previewMeta(id: string): Pick<Metadata, "openGraph"> {
-  return { openGraph: { type: "website", siteName: SITE.name, images: [{ url: previewPath(id), ...CARD_SIZE, alt: previewAlt(id), type: "image/png" }] } };
+  return { openGraph: { type: "website", url: "./", siteName: SITE.name, images: [{ url: previewPath(id), ...CARD_SIZE, alt: previewAlt(id), type: "image/png" }] } };
 }

@@ -230,6 +230,14 @@ test("the search box offers the names that start with the text first, then the n
   // The list stops at the limit, and a name that starts with the text is never pushed out by one that only holds it.
   assert.deepEqual(suggest(names, "s", none, 2), ["JavaScript", "Node.js"]);
   assert.deepEqual(suggest(["xa", "xb", "a1", "a2", "a3"], "a", none, 2), ["a1", "a2"]);
+  // A name is found without its dots, dashes and spaces, the way it is typed on a phone.
+  assert.deepEqual(suggest(names, "nextjs", none), ["Next.js"]);
+  assert.deepEqual(suggest(names, "node js", none), ["Node.js"]);
+  assert.deepEqual(suggest(names, "react-native", none), ["React Native"]);
+  // Only dots, dashes and spaces are dropped. Another sign is part of the name: "c++" is not "C" or "C#".
+  assert.deepEqual(suggest(["C", "C++", "C#", ".NET"], "c++", none), ["C++"]);
+  assert.deepEqual(suggest(["C", "C++", "C#", ".NET"], ".net", none), [".NET"]);
+  assert.deepEqual(suggest(names, "++", none), []);
 });
 
 test("a stack survives the trip through an address", () => {
